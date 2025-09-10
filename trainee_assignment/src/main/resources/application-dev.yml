@@ -1,0 +1,39 @@
+
+# Development Profiles Configuration
+
+server:
+  port: 8070
+
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5441/users_db
+    username: users
+    password: users123
+    driver-class-name: org.postgresql.Driver
+  jpa:
+    hibernate:
+      ddl-auto : create-drop
+    properties:
+      hibernate:
+       show_sql: true
+    open-in-view: false
+
+jwt:
+  secret-key: "daf66e01593f61a15b857cf433aae03a005812b31234e149036bcc8dee755dbb"
+  access-token:
+    expiration : 1800000 # 30 minutes
+  refresh-token:
+    expiration : 604800000 # 7 days
+
+logging:
+  file:
+    name: logs/dev-application.log
+  level:
+    com.example.trainee_assignment: DEBUG
+    org.springframework.security: DEBUG
+    org.hibernate.SQL: DEBUG
+    org.hibernate.type.descriptor.sql.BasicBinder : TRACE
+    root: INFO
+
+
+

@@ -1,0 +1,33 @@
+
+# Common configuration
+server:
+  port: 8070
+
+spring:
+  application:
+    name: trainee-assignment
+  jpa:
+    open-in-view: false
+  profiles:
+    active: dev
+
+# Common JWT structure  (values will be overridden by profiles)
+jwt:
+  secret-key: "daf66e01593f61a15b857cf433aae03a005812b31234e149036bcc8dee755dbb"
+  access-token:
+    expiration: 1800000
+  refresh-token:
+    expiration: 604800000
+
+# Logging configuration (optional - logback-spring.xml takes precedence)
+logging:
+#  file:
+#    name: logs/application.log
+#  level:
+#    com.example.trainee_assignment: DEBUG
+#    org.springframework.security: DEBUG
+#    org.hibernate.SQL: DEBUG
+#    org.hibernate.type.descriptor.sql.BasicBinder: TRACE
+  pattern:
+    console: "%clr(%d{yyyy-MM-dd HH:mm:ss.SSS}){faint} %clr(%5p) %clr(${PID:- }){magenta} %clr(---){faint} %clr([%15.15t]){faint} %clr(%-40.40logger{39}){cyan} %clr(:){faint} %m%n%wEx"
+    file: "%d{yyyy-MM-dd HH:mm:ss.SSS} [%thread] %-5level %logger{36} - %msg%n"

@@ -1,0 +1,580 @@
+2025-09-07 00:07:09.902 [parallel-1] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/logout', method=POST}
+2025-09-07 00:07:09.904 [parallel-1] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'POST /users/api/v1/auth/register' doesn't match 'POST /logout'
+2025-09-07 00:07:09.904 [parallel-1] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - No matches found
+2025-09-07 00:07:09.905 [parallel-1] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/users/api/v1/auth/login/**', method=POST}
+2025-09-07 00:07:09.905 [parallel-1] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'POST /users/api/v1/auth/register' doesn't match 'POST /users/api/v1/auth/login/**'
+2025-09-07 00:07:09.905 [parallel-1] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - No matches found
+2025-09-07 00:07:09.905 [parallel-1] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/users/api/v1/auth/refresh/**', method=POST}
+2025-09-07 00:07:09.905 [parallel-1] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'POST /users/api/v1/auth/register' doesn't match 'POST /users/api/v1/auth/refresh/**'
+2025-09-07 00:07:09.905 [parallel-1] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - No matches found
+2025-09-07 00:07:09.905 [parallel-1] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/users/api/v1/auth/register/**', method=POST}
+2025-09-07 00:07:09.906 [parallel-1] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Checking match of request : '/users/api/v1/auth/register'; against '/users/api/v1/auth/register/**'
+2025-09-07 00:07:09.906 [parallel-1] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - matched
+2025-09-07 00:07:09.906 [parallel-1] DEBUG o.s.s.w.s.a.DelegatingReactiveAuthorizationManager - Checking authorization on '/users/api/v1/auth/register' using org.springframework.security.config.web.server.ServerHttpSecurity$AuthorizeExchangeSpec$Access$$Lambda$802/0x0000000801536220@3d0081a6
+2025-09-07 00:07:09.906 [parallel-1] DEBUG o.s.s.w.s.a.AuthorizationWebFilter - Authorization successful
+2025-09-07 00:08:41.364 [parallel-3] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/logout', method=POST}
+2025-09-07 00:08:41.365 [parallel-3] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'POST /users/api/v1/auth/login' doesn't match 'POST /logout'
+2025-09-07 00:08:41.365 [parallel-3] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - No matches found
+2025-09-07 00:08:41.366 [parallel-3] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/users/api/v1/auth/login/**', method=POST}
+2025-09-07 00:08:41.366 [parallel-3] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Checking match of request : '/users/api/v1/auth/login'; against '/users/api/v1/auth/login/**'
+2025-09-07 00:08:41.366 [parallel-3] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - matched
+2025-09-07 00:08:41.366 [parallel-3] DEBUG o.s.s.w.s.a.DelegatingReactiveAuthorizationManager - Checking authorization on '/users/api/v1/auth/login' using org.springframework.security.config.web.server.ServerHttpSecurity$AuthorizeExchangeSpec$Access$$Lambda$802/0x0000000801536220@3d0081a6
+2025-09-07 00:08:41.366 [parallel-3] DEBUG o.s.s.w.s.a.AuthorizationWebFilter - Authorization successful
+2025-09-07 00:09:45.373 [parallel-5] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/logout', method=POST}
+2025-09-07 00:09:45.373 [parallel-5] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'GET /courses/api/v1/course/4' doesn't match 'POST /logout'
+2025-09-07 00:09:45.373 [parallel-5] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - No matches found
+2025-09-07 00:09:45.373 [parallel-5] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/users/api/v1/auth/login/**', method=POST}
+2025-09-07 00:09:45.373 [parallel-5] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'GET /courses/api/v1/course/4' doesn't match 'POST /users/api/v1/auth/login/**'
+2025-09-07 00:09:45.373 [parallel-5] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - No matches found
+2025-09-07 00:09:45.373 [parallel-5] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/users/api/v1/auth/refresh/**', method=POST}
+2025-09-07 00:09:45.373 [parallel-5] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'GET /courses/api/v1/course/4' doesn't match 'POST /users/api/v1/auth/refresh/**'
+2025-09-07 00:09:45.373 [parallel-5] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - No matches found
+2025-09-07 00:09:45.373 [parallel-5] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/users/api/v1/auth/register/**', method=POST}
+2025-09-07 00:09:45.373 [parallel-5] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'GET /courses/api/v1/course/4' doesn't match 'POST /users/api/v1/auth/register/**'
+2025-09-07 00:09:45.374 [parallel-5] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - No matches found
+2025-09-07 00:09:45.374 [parallel-5] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/users/api/v1/auth/users/**', method=GET}
+2025-09-07 00:09:45.374 [parallel-5] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'GET /courses/api/v1/course/4' doesn't match 'GET /users/api/v1/auth/users/**'
+2025-09-07 00:09:45.374 [parallel-5] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - No matches found
+2025-09-07 00:09:45.374 [parallel-5] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/users/api/v1/auth/users', method=POST}
+2025-09-07 00:09:45.374 [parallel-5] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'GET /courses/api/v1/course/4' doesn't match 'POST /users/api/v1/auth/users'
+2025-09-07 00:09:45.374 [parallel-5] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - No matches found
+2025-09-07 00:09:45.374 [parallel-5] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/users/api/v1/auth/users/**', method=PUT}
+2025-09-07 00:09:45.374 [parallel-5] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'GET /courses/api/v1/course/4' doesn't match 'PUT /users/api/v1/auth/users/**'
+2025-09-07 00:09:45.374 [parallel-5] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - No matches found
+2025-09-07 00:09:45.374 [parallel-5] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/users/api/v1/auth/status/**', method=GET}
+2025-09-07 00:09:45.374 [parallel-5] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'GET /courses/api/v1/course/4' doesn't match 'GET /users/api/v1/auth/status/**'
+2025-09-07 00:09:45.374 [parallel-5] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - No matches found
+2025-09-07 00:09:45.374 [parallel-5] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/users/api/v1/auth/status/**', method=PUT}
+2025-09-07 00:09:45.374 [parallel-5] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'GET /courses/api/v1/course/4' doesn't match 'PUT /users/api/v1/auth/status/**'
+2025-09-07 00:09:45.374 [parallel-5] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - No matches found
+2025-09-07 00:09:45.374 [parallel-5] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/users/api/v1/auth/deleted/{userId}', method=DELETE}
+2025-09-07 00:09:45.374 [parallel-5] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'GET /courses/api/v1/course/4' doesn't match 'DELETE /users/api/v1/auth/deleted/{userId}'
+2025-09-07 00:09:45.374 [parallel-5] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - No matches found
+2025-09-07 00:09:45.374 [parallel-5] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/users/api/v1/auth/deleted/{userId}', method=GET}
+2025-09-07 00:09:45.374 [parallel-5] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'GET /courses/api/v1/course/4' doesn't match 'GET /users/api/v1/auth/deleted/{userId}'
+2025-09-07 00:09:45.374 [parallel-5] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - No matches found
+2025-09-07 00:09:45.374 [parallel-5] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/users/api/v1/auth/reset-password/{user-Id}', method=POST}
+2025-09-07 00:09:45.374 [parallel-5] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'GET /courses/api/v1/course/4' doesn't match 'POST /users/api/v1/auth/reset-password/{user-Id}'
+2025-09-07 00:09:45.374 [parallel-5] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - No matches found
+2025-09-07 00:09:45.374 [parallel-5] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/users/api/v1/auth/reset-password/{user-Id}', method=PUT}
+2025-09-07 00:09:45.374 [parallel-5] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'GET /courses/api/v1/course/4' doesn't match 'PUT /users/api/v1/auth/reset-password/{user-Id}'
+2025-09-07 00:09:45.374 [parallel-5] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - No matches found
+2025-09-07 00:09:45.374 [parallel-5] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/.well-known/**', method=null}
+2025-09-07 00:09:45.374 [parallel-5] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'GET /courses/api/v1/course/4' doesn't match 'null /.well-known/**'
+2025-09-07 00:09:45.374 [parallel-5] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - No matches found
+2025-09-07 00:09:45.374 [parallel-5] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/swagger-ui/**', method=null}
+2025-09-07 00:09:45.374 [parallel-5] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'GET /courses/api/v1/course/4' doesn't match 'null /swagger-ui/**'
+2025-09-07 00:09:45.374 [parallel-5] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/v3/api-docs/**', method=null}
+2025-09-07 00:09:45.374 [parallel-5] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'GET /courses/api/v1/course/4' doesn't match 'null /v3/api-docs/**'
+2025-09-07 00:09:45.374 [parallel-5] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - No matches found
+2025-09-07 00:09:45.374 [parallel-5] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/api/v1/course/**', method=GET}
+2025-09-07 00:09:45.374 [parallel-5] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'GET /courses/api/v1/course/4' doesn't match 'GET /api/v1/course/**'
+2025-09-07 00:09:45.374 [parallel-5] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/courses/**', method=GET}
+2025-09-07 00:09:45.374 [parallel-5] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Checking match of request : '/courses/api/v1/course/4'; against '/courses/**'
+2025-09-07 00:09:45.374 [parallel-5] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - matched
+2025-09-07 00:09:45.374 [parallel-5] DEBUG o.s.s.w.s.a.DelegatingReactiveAuthorizationManager - Checking authorization on '/courses/api/v1/course/4' using org.springframework.security.authorization.AuthorityReactiveAuthorizationManager@4b244f3b
+2025-09-07 00:09:45.375 [parallel-5] DEBUG o.s.s.w.s.a.AuthorizationWebFilter - Authorization successful
+2025-09-07 00:09:58.190 [parallel-7] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/logout', method=POST}
+2025-09-07 00:09:58.192 [parallel-7] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'PUT /course/2/status/4' doesn't match 'POST /logout'
+2025-09-07 00:09:58.192 [parallel-7] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - No matches found
+2025-09-07 00:09:58.192 [parallel-7] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/users/api/v1/auth/login/**', method=POST}
+2025-09-07 00:09:58.192 [parallel-7] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'PUT /course/2/status/4' doesn't match 'POST /users/api/v1/auth/login/**'
+2025-09-07 00:09:58.192 [parallel-7] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - No matches found
+2025-09-07 00:09:58.192 [parallel-7] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/users/api/v1/auth/refresh/**', method=POST}
+2025-09-07 00:09:58.192 [parallel-7] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'PUT /course/2/status/4' doesn't match 'POST /users/api/v1/auth/refresh/**'
+2025-09-07 00:09:58.192 [parallel-7] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - No matches found
+2025-09-07 00:09:58.192 [parallel-7] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/users/api/v1/auth/register/**', method=POST}
+2025-09-07 00:09:58.193 [parallel-7] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'PUT /course/2/status/4' doesn't match 'POST /users/api/v1/auth/register/**'
+2025-09-07 00:09:58.193 [parallel-7] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - No matches found
+2025-09-07 00:09:58.193 [parallel-7] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/users/api/v1/auth/users/**', method=GET}
+2025-09-07 00:09:58.193 [parallel-7] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'PUT /course/2/status/4' doesn't match 'GET /users/api/v1/auth/users/**'
+2025-09-07 00:09:58.193 [parallel-7] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - No matches found
+2025-09-07 00:09:58.193 [parallel-7] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/users/api/v1/auth/users', method=POST}
+2025-09-07 00:09:58.193 [parallel-7] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'PUT /course/2/status/4' doesn't match 'POST /users/api/v1/auth/users'
+2025-09-07 00:09:58.193 [parallel-7] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - No matches found
+2025-09-07 00:09:58.193 [parallel-7] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/users/api/v1/auth/users/**', method=PUT}
+2025-09-07 00:09:58.193 [parallel-7] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'PUT /course/2/status/4' doesn't match 'PUT /users/api/v1/auth/users/**'
+2025-09-07 00:09:58.193 [parallel-7] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - No matches found
+2025-09-07 00:09:58.193 [parallel-7] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/users/api/v1/auth/status/**', method=GET}
+2025-09-07 00:09:58.193 [parallel-7] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'PUT /course/2/status/4' doesn't match 'GET /users/api/v1/auth/status/**'
+2025-09-07 00:09:58.193 [parallel-7] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - No matches found
+2025-09-07 00:09:58.193 [parallel-7] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/users/api/v1/auth/status/**', method=PUT}
+2025-09-07 00:09:58.194 [parallel-7] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'PUT /course/2/status/4' doesn't match 'PUT /users/api/v1/auth/status/**'
+2025-09-07 00:09:58.194 [parallel-7] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - No matches found
+2025-09-07 00:09:58.194 [parallel-7] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/users/api/v1/auth/deleted/{userId}', method=DELETE}
+2025-09-07 00:09:58.194 [parallel-7] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'PUT /course/2/status/4' doesn't match 'DELETE /users/api/v1/auth/deleted/{userId}'
+2025-09-07 00:09:58.194 [parallel-7] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - No matches found
+2025-09-07 00:09:58.194 [parallel-7] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/users/api/v1/auth/deleted/{userId}', method=GET}
+2025-09-07 00:09:58.194 [parallel-7] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'PUT /course/2/status/4' doesn't match 'GET /users/api/v1/auth/deleted/{userId}'
+2025-09-07 00:09:58.194 [parallel-7] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - No matches found
+2025-09-07 00:09:58.194 [parallel-7] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/users/api/v1/auth/reset-password/{user-Id}', method=POST}
+2025-09-07 00:09:58.194 [parallel-7] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'PUT /course/2/status/4' doesn't match 'POST /users/api/v1/auth/reset-password/{user-Id}'
+2025-09-07 00:09:58.194 [parallel-7] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - No matches found
+2025-09-07 00:09:58.194 [parallel-7] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/users/api/v1/auth/reset-password/{user-Id}', method=PUT}
+2025-09-07 00:09:58.194 [parallel-7] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'PUT /course/2/status/4' doesn't match 'PUT /users/api/v1/auth/reset-password/{user-Id}'
+2025-09-07 00:09:58.194 [parallel-7] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - No matches found
+2025-09-07 00:09:58.194 [parallel-7] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/.well-known/**', method=null}
+2025-09-07 00:09:58.195 [parallel-7] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'PUT /course/2/status/4' doesn't match 'null /.well-known/**'
+2025-09-07 00:09:58.195 [parallel-7] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - No matches found
+2025-09-07 00:09:58.195 [parallel-7] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/swagger-ui/**', method=null}
+2025-09-07 00:09:58.195 [parallel-7] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'PUT /course/2/status/4' doesn't match 'null /swagger-ui/**'
+2025-09-07 00:09:58.195 [parallel-7] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/v3/api-docs/**', method=null}
+2025-09-07 00:09:58.195 [parallel-7] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'PUT /course/2/status/4' doesn't match 'null /v3/api-docs/**'
+2025-09-07 00:09:58.195 [parallel-7] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - No matches found
+2025-09-07 00:09:58.195 [parallel-7] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/api/v1/course/**', method=GET}
+2025-09-07 00:09:58.195 [parallel-7] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'PUT /course/2/status/4' doesn't match 'GET /api/v1/course/**'
+2025-09-07 00:09:58.195 [parallel-7] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/courses/**', method=GET}
+2025-09-07 00:09:58.195 [parallel-7] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'PUT /course/2/status/4' doesn't match 'GET /courses/**'
+2025-09-07 00:09:58.195 [parallel-7] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - No matches found
+2025-09-07 00:09:58.195 [parallel-7] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/api/v1/course/**', method=POST}
+2025-09-07 00:09:58.195 [parallel-7] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'PUT /course/2/status/4' doesn't match 'POST /api/v1/course/**'
+2025-09-07 00:09:58.195 [parallel-7] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/courses/**', method=POST}
+2025-09-07 00:09:58.195 [parallel-7] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'PUT /course/2/status/4' doesn't match 'POST /courses/**'
+2025-09-07 00:09:58.195 [parallel-7] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - No matches found
+2025-09-07 00:09:58.195 [parallel-7] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/api/v1/course/**', method=PUT}
+2025-09-07 00:09:58.195 [parallel-7] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'PUT /course/2/status/4' doesn't match 'PUT /api/v1/course/**'
+2025-09-07 00:09:58.195 [parallel-7] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/courses/**', method=PUT}
+2025-09-07 00:09:58.195 [parallel-7] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'PUT /course/2/status/4' doesn't match 'PUT /courses/**'
+2025-09-07 00:09:58.195 [parallel-7] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - No matches found
+2025-09-07 00:09:58.195 [parallel-7] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/api/v1/course/{course_Id}/status', method=PUT}
+2025-09-07 00:09:58.195 [parallel-7] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'PUT /course/2/status/4' doesn't match 'PUT /api/v1/course/{course_Id}/status'
+2025-09-07 00:09:58.196 [parallel-7] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/courses/**', method=PUT}
+2025-09-07 00:09:58.196 [parallel-7] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'PUT /course/2/status/4' doesn't match 'PUT /courses/**'
+2025-09-07 00:09:58.196 [parallel-7] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - No matches found
+2025-09-07 00:09:58.196 [parallel-7] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/api/v1/course/**', method=DELETE}
+2025-09-07 00:09:58.196 [parallel-7] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'PUT /course/2/status/4' doesn't match 'DELETE /api/v1/course/**'
+2025-09-07 00:09:58.196 [parallel-7] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/courses/**', method=DELETE}
+2025-09-07 00:09:58.196 [parallel-7] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'PUT /course/2/status/4' doesn't match 'DELETE /courses/**'
+2025-09-07 00:09:58.196 [parallel-7] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - No matches found
+2025-09-07 00:09:58.196 [parallel-7] DEBUG o.s.s.w.s.a.DelegatingReactiveAuthorizationManager - Checking authorization on '/course/2/status/4' using org.springframework.security.authorization.AuthenticatedReactiveAuthorizationManager@496ec0f1
+2025-09-07 00:09:58.196 [parallel-7] DEBUG o.s.s.w.s.a.AuthorizationWebFilter - Authorization successful
+2025-09-07 00:10:13.031 [parallel-8] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/logout', method=POST}
+2025-09-07 00:10:13.032 [parallel-8] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'PUT /course/2/status/5' doesn't match 'POST /logout'
+2025-09-07 00:10:13.033 [parallel-8] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - No matches found
+2025-09-07 00:10:13.033 [parallel-8] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/users/api/v1/auth/login/**', method=POST}
+2025-09-07 00:10:13.033 [parallel-8] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'PUT /course/2/status/5' doesn't match 'POST /users/api/v1/auth/login/**'
+2025-09-07 00:10:13.033 [parallel-8] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - No matches found
+2025-09-07 00:10:13.033 [parallel-8] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/users/api/v1/auth/refresh/**', method=POST}
+2025-09-07 00:10:13.033 [parallel-8] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'PUT /course/2/status/5' doesn't match 'POST /users/api/v1/auth/refresh/**'
+2025-09-07 00:10:13.033 [parallel-8] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - No matches found
+2025-09-07 00:10:13.033 [parallel-8] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/users/api/v1/auth/register/**', method=POST}
+2025-09-07 00:10:13.033 [parallel-8] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'PUT /course/2/status/5' doesn't match 'POST /users/api/v1/auth/register/**'
+2025-09-07 00:10:13.033 [parallel-8] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - No matches found
+2025-09-07 00:10:13.034 [parallel-8] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/users/api/v1/auth/users/**', method=GET}
+2025-09-07 00:10:13.034 [parallel-8] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'PUT /course/2/status/5' doesn't match 'GET /users/api/v1/auth/users/**'
+2025-09-07 00:10:13.034 [parallel-8] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - No matches found
+2025-09-07 00:10:13.034 [parallel-8] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/users/api/v1/auth/users', method=POST}
+2025-09-07 00:10:13.034 [parallel-8] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'PUT /course/2/status/5' doesn't match 'POST /users/api/v1/auth/users'
+2025-09-07 00:10:13.034 [parallel-8] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - No matches found
+2025-09-07 00:10:13.034 [parallel-8] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/users/api/v1/auth/users/**', method=PUT}
+2025-09-07 00:10:13.034 [parallel-8] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'PUT /course/2/status/5' doesn't match 'PUT /users/api/v1/auth/users/**'
+2025-09-07 00:10:13.034 [parallel-8] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - No matches found
+2025-09-07 00:10:13.034 [parallel-8] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/users/api/v1/auth/status/**', method=GET}
+2025-09-07 00:10:13.034 [parallel-8] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'PUT /course/2/status/5' doesn't match 'GET /users/api/v1/auth/status/**'
+2025-09-07 00:10:13.034 [parallel-8] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - No matches found
+2025-09-07 00:10:13.034 [parallel-8] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/users/api/v1/auth/status/**', method=PUT}
+2025-09-07 00:10:13.034 [parallel-8] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'PUT /course/2/status/5' doesn't match 'PUT /users/api/v1/auth/status/**'
+2025-09-07 00:10:13.034 [parallel-8] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - No matches found
+2025-09-07 00:10:13.034 [parallel-8] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/users/api/v1/auth/deleted/{userId}', method=DELETE}
+2025-09-07 00:10:13.034 [parallel-8] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'PUT /course/2/status/5' doesn't match 'DELETE /users/api/v1/auth/deleted/{userId}'
+2025-09-07 00:10:13.034 [parallel-8] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - No matches found
+2025-09-07 00:10:13.035 [parallel-8] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/users/api/v1/auth/deleted/{userId}', method=GET}
+2025-09-07 00:10:13.035 [parallel-8] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'PUT /course/2/status/5' doesn't match 'GET /users/api/v1/auth/deleted/{userId}'
+2025-09-07 00:10:13.035 [parallel-8] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - No matches found
+2025-09-07 00:10:13.035 [parallel-8] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/users/api/v1/auth/reset-password/{user-Id}', method=POST}
+2025-09-07 00:10:13.035 [parallel-8] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'PUT /course/2/status/5' doesn't match 'POST /users/api/v1/auth/reset-password/{user-Id}'
+2025-09-07 00:10:13.035 [parallel-8] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - No matches found
+2025-09-07 00:10:13.035 [parallel-8] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/users/api/v1/auth/reset-password/{user-Id}', method=PUT}
+2025-09-07 00:10:13.035 [parallel-8] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'PUT /course/2/status/5' doesn't match 'PUT /users/api/v1/auth/reset-password/{user-Id}'
+2025-09-07 00:10:13.035 [parallel-8] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - No matches found
+2025-09-07 00:10:13.035 [parallel-8] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/.well-known/**', method=null}
+2025-09-07 00:10:13.035 [parallel-8] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'PUT /course/2/status/5' doesn't match 'null /.well-known/**'
+2025-09-07 00:10:13.035 [parallel-8] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - No matches found
+2025-09-07 00:10:13.035 [parallel-8] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/swagger-ui/**', method=null}
+2025-09-07 00:10:13.035 [parallel-8] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'PUT /course/2/status/5' doesn't match 'null /swagger-ui/**'
+2025-09-07 00:10:13.035 [parallel-8] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/v3/api-docs/**', method=null}
+2025-09-07 00:10:13.035 [parallel-8] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'PUT /course/2/status/5' doesn't match 'null /v3/api-docs/**'
+2025-09-07 00:10:13.035 [parallel-8] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - No matches found
+2025-09-07 00:10:13.035 [parallel-8] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/api/v1/course/**', method=GET}
+2025-09-07 00:10:13.035 [parallel-8] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'PUT /course/2/status/5' doesn't match 'GET /api/v1/course/**'
+2025-09-07 00:10:13.035 [parallel-8] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/courses/**', method=GET}
+2025-09-07 00:10:13.035 [parallel-8] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'PUT /course/2/status/5' doesn't match 'GET /courses/**'
+2025-09-07 00:10:13.035 [parallel-8] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - No matches found
+2025-09-07 00:10:13.035 [parallel-8] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/api/v1/course/**', method=POST}
+2025-09-07 00:10:13.035 [parallel-8] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'PUT /course/2/status/5' doesn't match 'POST /api/v1/course/**'
+2025-09-07 00:10:13.036 [parallel-8] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/courses/**', method=POST}
+2025-09-07 00:10:13.036 [parallel-8] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'PUT /course/2/status/5' doesn't match 'POST /courses/**'
+2025-09-07 00:10:13.036 [parallel-8] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - No matches found
+2025-09-07 00:10:13.036 [parallel-8] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/api/v1/course/**', method=PUT}
+2025-09-07 00:10:13.036 [parallel-8] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'PUT /course/2/status/5' doesn't match 'PUT /api/v1/course/**'
+2025-09-07 00:10:13.036 [parallel-8] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/courses/**', method=PUT}
+2025-09-07 00:10:13.036 [parallel-8] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'PUT /course/2/status/5' doesn't match 'PUT /courses/**'
+2025-09-07 00:10:13.036 [parallel-8] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - No matches found
+2025-09-07 00:10:13.036 [parallel-8] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/api/v1/course/{course_Id}/status', method=PUT}
+2025-09-07 00:10:13.036 [parallel-8] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'PUT /course/2/status/5' doesn't match 'PUT /api/v1/course/{course_Id}/status'
+2025-09-07 00:10:13.036 [parallel-8] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/courses/**', method=PUT}
+2025-09-07 00:10:13.036 [parallel-8] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'PUT /course/2/status/5' doesn't match 'PUT /courses/**'
+2025-09-07 00:10:13.036 [parallel-8] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - No matches found
+2025-09-07 00:10:13.036 [parallel-8] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/api/v1/course/**', method=DELETE}
+2025-09-07 00:10:13.036 [parallel-8] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'PUT /course/2/status/5' doesn't match 'DELETE /api/v1/course/**'
+2025-09-07 00:10:13.036 [parallel-8] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/courses/**', method=DELETE}
+2025-09-07 00:10:13.036 [parallel-8] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'PUT /course/2/status/5' doesn't match 'DELETE /courses/**'
+2025-09-07 00:10:13.036 [parallel-8] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - No matches found
+2025-09-07 00:10:13.036 [parallel-8] DEBUG o.s.s.w.s.a.DelegatingReactiveAuthorizationManager - Checking authorization on '/course/2/status/5' using org.springframework.security.authorization.AuthenticatedReactiveAuthorizationManager@496ec0f1
+2025-09-07 00:10:13.036 [parallel-8] DEBUG o.s.s.w.s.a.AuthorizationWebFilter - Authorization successful
+2025-09-07 00:10:22.320 [parallel-9] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/logout', method=POST}
+2025-09-07 00:10:22.321 [parallel-9] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'PUT /course/2/status/2' doesn't match 'POST /logout'
+2025-09-07 00:10:22.321 [parallel-9] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - No matches found
+2025-09-07 00:10:22.321 [parallel-9] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/users/api/v1/auth/login/**', method=POST}
+2025-09-07 00:10:22.321 [parallel-9] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'PUT /course/2/status/2' doesn't match 'POST /users/api/v1/auth/login/**'
+2025-09-07 00:10:22.321 [parallel-9] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - No matches found
+2025-09-07 00:10:22.322 [parallel-9] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/users/api/v1/auth/refresh/**', method=POST}
+2025-09-07 00:10:22.322 [parallel-9] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'PUT /course/2/status/2' doesn't match 'POST /users/api/v1/auth/refresh/**'
+2025-09-07 00:10:22.322 [parallel-9] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - No matches found
+2025-09-07 00:10:22.322 [parallel-9] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/users/api/v1/auth/register/**', method=POST}
+2025-09-07 00:10:22.322 [parallel-9] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'PUT /course/2/status/2' doesn't match 'POST /users/api/v1/auth/register/**'
+2025-09-07 00:10:22.322 [parallel-9] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - No matches found
+2025-09-07 00:10:22.322 [parallel-9] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/users/api/v1/auth/users/**', method=GET}
+2025-09-07 00:10:22.322 [parallel-9] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'PUT /course/2/status/2' doesn't match 'GET /users/api/v1/auth/users/**'
+2025-09-07 00:10:22.322 [parallel-9] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - No matches found
+2025-09-07 00:10:22.322 [parallel-9] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/users/api/v1/auth/users', method=POST}
+2025-09-07 00:10:22.322 [parallel-9] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'PUT /course/2/status/2' doesn't match 'POST /users/api/v1/auth/users'
+2025-09-07 00:10:22.322 [parallel-9] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - No matches found
+2025-09-07 00:10:22.322 [parallel-9] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/users/api/v1/auth/users/**', method=PUT}
+2025-09-07 00:10:22.322 [parallel-9] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'PUT /course/2/status/2' doesn't match 'PUT /users/api/v1/auth/users/**'
+2025-09-07 00:10:22.322 [parallel-9] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - No matches found
+2025-09-07 00:10:22.322 [parallel-9] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/users/api/v1/auth/status/**', method=GET}
+2025-09-07 00:10:22.322 [parallel-9] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'PUT /course/2/status/2' doesn't match 'GET /users/api/v1/auth/status/**'
+2025-09-07 00:10:22.322 [parallel-9] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - No matches found
+2025-09-07 00:10:22.323 [parallel-9] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/users/api/v1/auth/status/**', method=PUT}
+2025-09-07 00:10:22.323 [parallel-9] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'PUT /course/2/status/2' doesn't match 'PUT /users/api/v1/auth/status/**'
+2025-09-07 00:10:22.323 [parallel-9] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - No matches found
+2025-09-07 00:10:22.323 [parallel-9] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/users/api/v1/auth/deleted/{userId}', method=DELETE}
+2025-09-07 00:10:22.323 [parallel-9] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'PUT /course/2/status/2' doesn't match 'DELETE /users/api/v1/auth/deleted/{userId}'
+2025-09-07 00:10:22.323 [parallel-9] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - No matches found
+2025-09-07 00:10:22.323 [parallel-9] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/users/api/v1/auth/deleted/{userId}', method=GET}
+2025-09-07 00:10:22.323 [parallel-9] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'PUT /course/2/status/2' doesn't match 'GET /users/api/v1/auth/deleted/{userId}'
+2025-09-07 00:10:22.323 [parallel-9] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - No matches found
+2025-09-07 00:10:22.323 [parallel-9] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/users/api/v1/auth/reset-password/{user-Id}', method=POST}
+2025-09-07 00:10:22.323 [parallel-9] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'PUT /course/2/status/2' doesn't match 'POST /users/api/v1/auth/reset-password/{user-Id}'
+2025-09-07 00:10:22.323 [parallel-9] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - No matches found
+2025-09-07 00:10:22.323 [parallel-9] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/users/api/v1/auth/reset-password/{user-Id}', method=PUT}
+2025-09-07 00:10:22.323 [parallel-9] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'PUT /course/2/status/2' doesn't match 'PUT /users/api/v1/auth/reset-password/{user-Id}'
+2025-09-07 00:10:22.323 [parallel-9] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - No matches found
+2025-09-07 00:10:22.323 [parallel-9] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/.well-known/**', method=null}
+2025-09-07 00:10:22.323 [parallel-9] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'PUT /course/2/status/2' doesn't match 'null /.well-known/**'
+2025-09-07 00:10:22.324 [parallel-9] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - No matches found
+2025-09-07 00:10:22.324 [parallel-9] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/swagger-ui/**', method=null}
+2025-09-07 00:10:22.324 [parallel-9] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'PUT /course/2/status/2' doesn't match 'null /swagger-ui/**'
+2025-09-07 00:10:22.324 [parallel-9] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/v3/api-docs/**', method=null}
+2025-09-07 00:10:22.324 [parallel-9] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'PUT /course/2/status/2' doesn't match 'null /v3/api-docs/**'
+2025-09-07 00:10:22.324 [parallel-9] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - No matches found
+2025-09-07 00:10:22.324 [parallel-9] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/api/v1/course/**', method=GET}
+2025-09-07 00:10:22.324 [parallel-9] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'PUT /course/2/status/2' doesn't match 'GET /api/v1/course/**'
+2025-09-07 00:10:22.324 [parallel-9] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/courses/**', method=GET}
+2025-09-07 00:10:22.324 [parallel-9] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'PUT /course/2/status/2' doesn't match 'GET /courses/**'
+2025-09-07 00:10:22.324 [parallel-9] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - No matches found
+2025-09-07 00:10:22.324 [parallel-9] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/api/v1/course/**', method=POST}
+2025-09-07 00:10:22.324 [parallel-9] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'PUT /course/2/status/2' doesn't match 'POST /api/v1/course/**'
+2025-09-07 00:10:22.324 [parallel-9] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/courses/**', method=POST}
+2025-09-07 00:10:22.324 [parallel-9] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'PUT /course/2/status/2' doesn't match 'POST /courses/**'
+2025-09-07 00:10:22.324 [parallel-9] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - No matches found
+2025-09-07 00:10:22.325 [parallel-9] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/api/v1/course/**', method=PUT}
+2025-09-07 00:10:22.325 [parallel-9] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'PUT /course/2/status/2' doesn't match 'PUT /api/v1/course/**'
+2025-09-07 00:10:22.325 [parallel-9] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/courses/**', method=PUT}
+2025-09-07 00:10:22.325 [parallel-9] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'PUT /course/2/status/2' doesn't match 'PUT /courses/**'
+2025-09-07 00:10:22.325 [parallel-9] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - No matches found
+2025-09-07 00:10:22.325 [parallel-9] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/api/v1/course/{course_Id}/status', method=PUT}
+2025-09-07 00:10:22.325 [parallel-9] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'PUT /course/2/status/2' doesn't match 'PUT /api/v1/course/{course_Id}/status'
+2025-09-07 00:10:22.325 [parallel-9] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/courses/**', method=PUT}
+2025-09-07 00:10:22.325 [parallel-9] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'PUT /course/2/status/2' doesn't match 'PUT /courses/**'
+2025-09-07 00:10:22.325 [parallel-9] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - No matches found
+2025-09-07 00:10:22.325 [parallel-9] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/api/v1/course/**', method=DELETE}
+2025-09-07 00:10:22.325 [parallel-9] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'PUT /course/2/status/2' doesn't match 'DELETE /api/v1/course/**'
+2025-09-07 00:10:22.325 [parallel-9] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/courses/**', method=DELETE}
+2025-09-07 00:10:22.325 [parallel-9] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'PUT /course/2/status/2' doesn't match 'DELETE /courses/**'
+2025-09-07 00:10:22.325 [parallel-9] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - No matches found
+2025-09-07 00:10:22.325 [parallel-9] DEBUG o.s.s.w.s.a.DelegatingReactiveAuthorizationManager - Checking authorization on '/course/2/status/2' using org.springframework.security.authorization.AuthenticatedReactiveAuthorizationManager@496ec0f1
+2025-09-07 00:10:22.325 [parallel-9] DEBUG o.s.s.w.s.a.AuthorizationWebFilter - Authorization successful
+2025-09-07 00:10:58.017 [parallel-10] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/logout', method=POST}
+2025-09-07 00:10:58.017 [parallel-10] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'GET /courses/api/v1/course' doesn't match 'POST /logout'
+2025-09-07 00:10:58.018 [parallel-10] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - No matches found
+2025-09-07 00:10:58.018 [parallel-10] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/users/api/v1/auth/login/**', method=POST}
+2025-09-07 00:10:58.018 [parallel-10] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'GET /courses/api/v1/course' doesn't match 'POST /users/api/v1/auth/login/**'
+2025-09-07 00:10:58.018 [parallel-10] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - No matches found
+2025-09-07 00:10:58.018 [parallel-10] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/users/api/v1/auth/refresh/**', method=POST}
+2025-09-07 00:10:58.018 [parallel-10] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'GET /courses/api/v1/course' doesn't match 'POST /users/api/v1/auth/refresh/**'
+2025-09-07 00:10:58.018 [parallel-10] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - No matches found
+2025-09-07 00:10:58.018 [parallel-10] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/users/api/v1/auth/register/**', method=POST}
+2025-09-07 00:10:58.018 [parallel-10] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'GET /courses/api/v1/course' doesn't match 'POST /users/api/v1/auth/register/**'
+2025-09-07 00:10:58.018 [parallel-10] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - No matches found
+2025-09-07 00:10:58.019 [parallel-10] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/users/api/v1/auth/users/**', method=GET}
+2025-09-07 00:10:58.019 [parallel-10] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'GET /courses/api/v1/course' doesn't match 'GET /users/api/v1/auth/users/**'
+2025-09-07 00:10:58.019 [parallel-10] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - No matches found
+2025-09-07 00:10:58.019 [parallel-10] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/users/api/v1/auth/users', method=POST}
+2025-09-07 00:10:58.019 [parallel-10] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'GET /courses/api/v1/course' doesn't match 'POST /users/api/v1/auth/users'
+2025-09-07 00:10:58.019 [parallel-10] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - No matches found
+2025-09-07 00:10:58.019 [parallel-10] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/users/api/v1/auth/users/**', method=PUT}
+2025-09-07 00:10:58.019 [parallel-10] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'GET /courses/api/v1/course' doesn't match 'PUT /users/api/v1/auth/users/**'
+2025-09-07 00:10:58.019 [parallel-10] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - No matches found
+2025-09-07 00:10:58.019 [parallel-10] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/users/api/v1/auth/status/**', method=GET}
+2025-09-07 00:10:58.019 [parallel-10] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'GET /courses/api/v1/course' doesn't match 'GET /users/api/v1/auth/status/**'
+2025-09-07 00:10:58.019 [parallel-10] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - No matches found
+2025-09-07 00:10:58.019 [parallel-10] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/users/api/v1/auth/status/**', method=PUT}
+2025-09-07 00:10:58.019 [parallel-10] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'GET /courses/api/v1/course' doesn't match 'PUT /users/api/v1/auth/status/**'
+2025-09-07 00:10:58.019 [parallel-10] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - No matches found
+2025-09-07 00:10:58.019 [parallel-10] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/users/api/v1/auth/deleted/{userId}', method=DELETE}
+2025-09-07 00:10:58.019 [parallel-10] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'GET /courses/api/v1/course' doesn't match 'DELETE /users/api/v1/auth/deleted/{userId}'
+2025-09-07 00:10:58.019 [parallel-10] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - No matches found
+2025-09-07 00:10:58.019 [parallel-10] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/users/api/v1/auth/deleted/{userId}', method=GET}
+2025-09-07 00:10:58.019 [parallel-10] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'GET /courses/api/v1/course' doesn't match 'GET /users/api/v1/auth/deleted/{userId}'
+2025-09-07 00:10:58.019 [parallel-10] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - No matches found
+2025-09-07 00:10:58.020 [parallel-10] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/users/api/v1/auth/reset-password/{user-Id}', method=POST}
+2025-09-07 00:10:58.020 [parallel-10] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'GET /courses/api/v1/course' doesn't match 'POST /users/api/v1/auth/reset-password/{user-Id}'
+2025-09-07 00:10:58.020 [parallel-10] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - No matches found
+2025-09-07 00:10:58.020 [parallel-10] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/users/api/v1/auth/reset-password/{user-Id}', method=PUT}
+2025-09-07 00:10:58.020 [parallel-10] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'GET /courses/api/v1/course' doesn't match 'PUT /users/api/v1/auth/reset-password/{user-Id}'
+2025-09-07 00:10:58.020 [parallel-10] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - No matches found
+2025-09-07 00:10:58.020 [parallel-10] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/.well-known/**', method=null}
+2025-09-07 00:10:58.020 [parallel-10] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'GET /courses/api/v1/course' doesn't match 'null /.well-known/**'
+2025-09-07 00:10:58.020 [parallel-10] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - No matches found
+2025-09-07 00:10:58.020 [parallel-10] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/swagger-ui/**', method=null}
+2025-09-07 00:10:58.020 [parallel-10] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'GET /courses/api/v1/course' doesn't match 'null /swagger-ui/**'
+2025-09-07 00:10:58.020 [parallel-10] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/v3/api-docs/**', method=null}
+2025-09-07 00:10:58.020 [parallel-10] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'GET /courses/api/v1/course' doesn't match 'null /v3/api-docs/**'
+2025-09-07 00:10:58.020 [parallel-10] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - No matches found
+2025-09-07 00:10:58.020 [parallel-10] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/api/v1/course/**', method=GET}
+2025-09-07 00:10:58.020 [parallel-10] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'GET /courses/api/v1/course' doesn't match 'GET /api/v1/course/**'
+2025-09-07 00:10:58.020 [parallel-10] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/courses/**', method=GET}
+2025-09-07 00:10:58.020 [parallel-10] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Checking match of request : '/courses/api/v1/course'; against '/courses/**'
+2025-09-07 00:10:58.020 [parallel-10] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - matched
+2025-09-07 00:10:58.020 [parallel-10] DEBUG o.s.s.w.s.a.DelegatingReactiveAuthorizationManager - Checking authorization on '/courses/api/v1/course' using org.springframework.security.authorization.AuthorityReactiveAuthorizationManager@4b244f3b
+2025-09-07 00:10:58.021 [parallel-10] DEBUG o.s.s.w.s.a.AuthorizationWebFilter - Authorization successful
+2025-09-07 00:11:06.334 [parallel-2] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/logout', method=POST}
+2025-09-07 00:11:06.334 [parallel-2] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'GET /courses/api/v1/course' doesn't match 'POST /logout'
+2025-09-07 00:11:06.334 [parallel-2] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - No matches found
+2025-09-07 00:11:06.335 [parallel-2] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/users/api/v1/auth/login/**', method=POST}
+2025-09-07 00:11:06.335 [parallel-2] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'GET /courses/api/v1/course' doesn't match 'POST /users/api/v1/auth/login/**'
+2025-09-07 00:11:06.335 [parallel-2] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - No matches found
+2025-09-07 00:11:06.335 [parallel-2] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/users/api/v1/auth/refresh/**', method=POST}
+2025-09-07 00:11:06.335 [parallel-2] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'GET /courses/api/v1/course' doesn't match 'POST /users/api/v1/auth/refresh/**'
+2025-09-07 00:11:06.335 [parallel-2] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - No matches found
+2025-09-07 00:11:06.335 [parallel-2] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/users/api/v1/auth/register/**', method=POST}
+2025-09-07 00:11:06.335 [parallel-2] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'GET /courses/api/v1/course' doesn't match 'POST /users/api/v1/auth/register/**'
+2025-09-07 00:11:06.335 [parallel-2] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - No matches found
+2025-09-07 00:11:06.335 [parallel-2] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/users/api/v1/auth/users/**', method=GET}
+2025-09-07 00:11:06.335 [parallel-2] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'GET /courses/api/v1/course' doesn't match 'GET /users/api/v1/auth/users/**'
+2025-09-07 00:11:06.335 [parallel-2] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - No matches found
+2025-09-07 00:11:06.335 [parallel-2] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/users/api/v1/auth/users', method=POST}
+2025-09-07 00:11:06.335 [parallel-2] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'GET /courses/api/v1/course' doesn't match 'POST /users/api/v1/auth/users'
+2025-09-07 00:11:06.335 [parallel-2] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - No matches found
+2025-09-07 00:11:06.335 [parallel-2] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/users/api/v1/auth/users/**', method=PUT}
+2025-09-07 00:11:06.335 [parallel-2] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'GET /courses/api/v1/course' doesn't match 'PUT /users/api/v1/auth/users/**'
+2025-09-07 00:11:06.336 [parallel-2] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - No matches found
+2025-09-07 00:11:06.336 [parallel-2] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/users/api/v1/auth/status/**', method=GET}
+2025-09-07 00:11:06.336 [parallel-2] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'GET /courses/api/v1/course' doesn't match 'GET /users/api/v1/auth/status/**'
+2025-09-07 00:11:06.336 [parallel-2] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - No matches found
+2025-09-07 00:11:06.336 [parallel-2] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/users/api/v1/auth/status/**', method=PUT}
+2025-09-07 00:11:06.336 [parallel-2] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'GET /courses/api/v1/course' doesn't match 'PUT /users/api/v1/auth/status/**'
+2025-09-07 00:11:06.336 [parallel-2] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - No matches found
+2025-09-07 00:11:06.336 [parallel-2] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/users/api/v1/auth/deleted/{userId}', method=DELETE}
+2025-09-07 00:11:06.336 [parallel-2] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'GET /courses/api/v1/course' doesn't match 'DELETE /users/api/v1/auth/deleted/{userId}'
+2025-09-07 00:11:06.336 [parallel-2] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - No matches found
+2025-09-07 00:11:06.336 [parallel-2] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/users/api/v1/auth/deleted/{userId}', method=GET}
+2025-09-07 00:11:06.336 [parallel-2] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'GET /courses/api/v1/course' doesn't match 'GET /users/api/v1/auth/deleted/{userId}'
+2025-09-07 00:11:06.336 [parallel-2] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - No matches found
+2025-09-07 00:11:06.336 [parallel-2] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/users/api/v1/auth/reset-password/{user-Id}', method=POST}
+2025-09-07 00:11:06.336 [parallel-2] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'GET /courses/api/v1/course' doesn't match 'POST /users/api/v1/auth/reset-password/{user-Id}'
+2025-09-07 00:11:06.336 [parallel-2] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - No matches found
+2025-09-07 00:11:06.336 [parallel-2] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/users/api/v1/auth/reset-password/{user-Id}', method=PUT}
+2025-09-07 00:11:06.336 [parallel-2] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'GET /courses/api/v1/course' doesn't match 'PUT /users/api/v1/auth/reset-password/{user-Id}'
+2025-09-07 00:11:06.336 [parallel-2] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - No matches found
+2025-09-07 00:11:06.337 [parallel-2] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/.well-known/**', method=null}
+2025-09-07 00:11:06.337 [parallel-2] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'GET /courses/api/v1/course' doesn't match 'null /.well-known/**'
+2025-09-07 00:11:06.337 [parallel-2] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - No matches found
+2025-09-07 00:11:06.337 [parallel-2] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/swagger-ui/**', method=null}
+2025-09-07 00:11:06.337 [parallel-2] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'GET /courses/api/v1/course' doesn't match 'null /swagger-ui/**'
+2025-09-07 00:11:06.337 [parallel-2] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/v3/api-docs/**', method=null}
+2025-09-07 00:11:06.337 [parallel-2] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'GET /courses/api/v1/course' doesn't match 'null /v3/api-docs/**'
+2025-09-07 00:11:06.337 [parallel-2] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - No matches found
+2025-09-07 00:11:06.337 [parallel-2] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/api/v1/course/**', method=GET}
+2025-09-07 00:11:06.337 [parallel-2] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'GET /courses/api/v1/course' doesn't match 'GET /api/v1/course/**'
+2025-09-07 00:11:06.337 [parallel-2] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/courses/**', method=GET}
+2025-09-07 00:11:06.337 [parallel-2] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Checking match of request : '/courses/api/v1/course'; against '/courses/**'
+2025-09-07 00:11:06.337 [parallel-2] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - matched
+2025-09-07 00:11:06.337 [parallel-2] DEBUG o.s.s.w.s.a.DelegatingReactiveAuthorizationManager - Checking authorization on '/courses/api/v1/course' using org.springframework.security.authorization.AuthorityReactiveAuthorizationManager@4b244f3b
+2025-09-07 00:11:06.337 [parallel-2] DEBUG o.s.s.w.s.a.AuthorizationWebFilter - Authorization successful
+2025-09-07 00:11:20.184 [parallel-3] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/logout', method=POST}
+2025-09-07 00:11:20.185 [parallel-3] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'GET /courses/api/v1/course' doesn't match 'POST /logout'
+2025-09-07 00:11:20.185 [parallel-3] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - No matches found
+2025-09-07 00:11:20.185 [parallel-3] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/users/api/v1/auth/login/**', method=POST}
+2025-09-07 00:11:20.185 [parallel-3] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'GET /courses/api/v1/course' doesn't match 'POST /users/api/v1/auth/login/**'
+2025-09-07 00:11:20.185 [parallel-3] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - No matches found
+2025-09-07 00:11:20.185 [parallel-3] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/users/api/v1/auth/refresh/**', method=POST}
+2025-09-07 00:11:20.185 [parallel-3] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'GET /courses/api/v1/course' doesn't match 'POST /users/api/v1/auth/refresh/**'
+2025-09-07 00:11:20.185 [parallel-3] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - No matches found
+2025-09-07 00:11:20.185 [parallel-3] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/users/api/v1/auth/register/**', method=POST}
+2025-09-07 00:11:20.185 [parallel-3] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'GET /courses/api/v1/course' doesn't match 'POST /users/api/v1/auth/register/**'
+2025-09-07 00:11:20.185 [parallel-3] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - No matches found
+2025-09-07 00:11:20.185 [parallel-3] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/users/api/v1/auth/users/**', method=GET}
+2025-09-07 00:11:20.185 [parallel-3] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'GET /courses/api/v1/course' doesn't match 'GET /users/api/v1/auth/users/**'
+2025-09-07 00:11:20.185 [parallel-3] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - No matches found
+2025-09-07 00:11:20.186 [parallel-3] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/users/api/v1/auth/users', method=POST}
+2025-09-07 00:11:20.186 [parallel-3] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'GET /courses/api/v1/course' doesn't match 'POST /users/api/v1/auth/users'
+2025-09-07 00:11:20.186 [parallel-3] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - No matches found
+2025-09-07 00:11:20.186 [parallel-3] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/users/api/v1/auth/users/**', method=PUT}
+2025-09-07 00:11:20.186 [parallel-3] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'GET /courses/api/v1/course' doesn't match 'PUT /users/api/v1/auth/users/**'
+2025-09-07 00:11:20.186 [parallel-3] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - No matches found
+2025-09-07 00:11:20.186 [parallel-3] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/users/api/v1/auth/status/**', method=GET}
+2025-09-07 00:11:20.186 [parallel-3] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'GET /courses/api/v1/course' doesn't match 'GET /users/api/v1/auth/status/**'
+2025-09-07 00:11:20.186 [parallel-3] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - No matches found
+2025-09-07 00:11:20.186 [parallel-3] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/users/api/v1/auth/status/**', method=PUT}
+2025-09-07 00:11:20.186 [parallel-3] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'GET /courses/api/v1/course' doesn't match 'PUT /users/api/v1/auth/status/**'
+2025-09-07 00:11:20.186 [parallel-3] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - No matches found
+2025-09-07 00:11:20.186 [parallel-3] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/users/api/v1/auth/deleted/{userId}', method=DELETE}
+2025-09-07 00:11:20.186 [parallel-3] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'GET /courses/api/v1/course' doesn't match 'DELETE /users/api/v1/auth/deleted/{userId}'
+2025-09-07 00:11:20.186 [parallel-3] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - No matches found
+2025-09-07 00:11:20.186 [parallel-3] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/users/api/v1/auth/deleted/{userId}', method=GET}
+2025-09-07 00:11:20.186 [parallel-3] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'GET /courses/api/v1/course' doesn't match 'GET /users/api/v1/auth/deleted/{userId}'
+2025-09-07 00:11:20.186 [parallel-3] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - No matches found
+2025-09-07 00:11:20.186 [parallel-3] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/users/api/v1/auth/reset-password/{user-Id}', method=POST}
+2025-09-07 00:11:20.187 [parallel-3] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'GET /courses/api/v1/course' doesn't match 'POST /users/api/v1/auth/reset-password/{user-Id}'
+2025-09-07 00:11:20.187 [parallel-3] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - No matches found
+2025-09-07 00:11:20.187 [parallel-3] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/users/api/v1/auth/reset-password/{user-Id}', method=PUT}
+2025-09-07 00:11:20.187 [parallel-3] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'GET /courses/api/v1/course' doesn't match 'PUT /users/api/v1/auth/reset-password/{user-Id}'
+2025-09-07 00:11:20.187 [parallel-3] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - No matches found
+2025-09-07 00:11:20.187 [parallel-3] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/.well-known/**', method=null}
+2025-09-07 00:11:20.187 [parallel-3] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'GET /courses/api/v1/course' doesn't match 'null /.well-known/**'
+2025-09-07 00:11:20.187 [parallel-3] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - No matches found
+2025-09-07 00:11:20.187 [parallel-3] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/swagger-ui/**', method=null}
+2025-09-07 00:11:20.187 [parallel-3] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'GET /courses/api/v1/course' doesn't match 'null /swagger-ui/**'
+2025-09-07 00:11:20.187 [parallel-3] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/v3/api-docs/**', method=null}
+2025-09-07 00:11:20.187 [parallel-3] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'GET /courses/api/v1/course' doesn't match 'null /v3/api-docs/**'
+2025-09-07 00:11:20.187 [parallel-3] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - No matches found
+2025-09-07 00:11:20.187 [parallel-3] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/api/v1/course/**', method=GET}
+2025-09-07 00:11:20.187 [parallel-3] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'GET /courses/api/v1/course' doesn't match 'GET /api/v1/course/**'
+2025-09-07 00:11:20.187 [parallel-3] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/courses/**', method=GET}
+2025-09-07 00:11:20.187 [parallel-3] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Checking match of request : '/courses/api/v1/course'; against '/courses/**'
+2025-09-07 00:11:20.187 [parallel-3] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - matched
+2025-09-07 00:11:20.187 [parallel-3] DEBUG o.s.s.w.s.a.DelegatingReactiveAuthorizationManager - Checking authorization on '/courses/api/v1/course' using org.springframework.security.authorization.AuthorityReactiveAuthorizationManager@4b244f3b
+2025-09-07 00:11:20.188 [parallel-3] DEBUG o.s.s.w.s.a.AuthorizationWebFilter - Authorization successful
+2025-09-07 00:11:39.017 [parallel-4] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/logout', method=POST}
+2025-09-07 00:11:39.018 [parallel-4] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'GET /users/api/v1/auth/users' doesn't match 'POST /logout'
+2025-09-07 00:11:39.018 [parallel-4] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - No matches found
+2025-09-07 00:11:39.018 [parallel-4] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/users/api/v1/auth/login/**', method=POST}
+2025-09-07 00:11:39.018 [parallel-4] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'GET /users/api/v1/auth/users' doesn't match 'POST /users/api/v1/auth/login/**'
+2025-09-07 00:11:39.018 [parallel-4] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - No matches found
+2025-09-07 00:11:39.018 [parallel-4] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/users/api/v1/auth/refresh/**', method=POST}
+2025-09-07 00:11:39.018 [parallel-4] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'GET /users/api/v1/auth/users' doesn't match 'POST /users/api/v1/auth/refresh/**'
+2025-09-07 00:11:39.018 [parallel-4] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - No matches found
+2025-09-07 00:11:39.018 [parallel-4] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/users/api/v1/auth/register/**', method=POST}
+2025-09-07 00:11:39.018 [parallel-4] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'GET /users/api/v1/auth/users' doesn't match 'POST /users/api/v1/auth/register/**'
+2025-09-07 00:11:39.019 [parallel-4] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - No matches found
+2025-09-07 00:11:39.019 [parallel-4] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/users/api/v1/auth/users/**', method=GET}
+2025-09-07 00:11:39.019 [parallel-4] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Checking match of request : '/users/api/v1/auth/users'; against '/users/api/v1/auth/users/**'
+2025-09-07 00:11:39.019 [parallel-4] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - matched
+2025-09-07 00:11:39.019 [parallel-4] DEBUG o.s.s.w.s.a.DelegatingReactiveAuthorizationManager - Checking authorization on '/users/api/v1/auth/users' using org.springframework.security.authorization.AuthorityReactiveAuthorizationManager@242e3415
+2025-09-07 00:11:39.019 [parallel-4] DEBUG o.s.s.w.s.a.AuthorizationWebFilter - Authorization successful
+2025-09-07 00:12:13.764 [parallel-6] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/logout', method=POST}
+2025-09-07 00:12:13.765 [parallel-6] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'PUT /users/api/v1/auth/status/3' doesn't match 'POST /logout'
+2025-09-07 00:12:13.765 [parallel-6] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - No matches found
+2025-09-07 00:12:13.765 [parallel-6] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/users/api/v1/auth/login/**', method=POST}
+2025-09-07 00:12:13.765 [parallel-6] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'PUT /users/api/v1/auth/status/3' doesn't match 'POST /users/api/v1/auth/login/**'
+2025-09-07 00:12:13.765 [parallel-6] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - No matches found
+2025-09-07 00:12:13.765 [parallel-6] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/users/api/v1/auth/refresh/**', method=POST}
+2025-09-07 00:12:13.765 [parallel-6] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'PUT /users/api/v1/auth/status/3' doesn't match 'POST /users/api/v1/auth/refresh/**'
+2025-09-07 00:12:13.765 [parallel-6] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - No matches found
+2025-09-07 00:12:13.765 [parallel-6] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/users/api/v1/auth/register/**', method=POST}
+2025-09-07 00:12:13.765 [parallel-6] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'PUT /users/api/v1/auth/status/3' doesn't match 'POST /users/api/v1/auth/register/**'
+2025-09-07 00:12:13.765 [parallel-6] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - No matches found
+2025-09-07 00:12:13.765 [parallel-6] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/users/api/v1/auth/users/**', method=GET}
+2025-09-07 00:12:13.765 [parallel-6] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'PUT /users/api/v1/auth/status/3' doesn't match 'GET /users/api/v1/auth/users/**'
+2025-09-07 00:12:13.765 [parallel-6] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - No matches found
+2025-09-07 00:12:13.765 [parallel-6] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/users/api/v1/auth/users', method=POST}
+2025-09-07 00:12:13.765 [parallel-6] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'PUT /users/api/v1/auth/status/3' doesn't match 'POST /users/api/v1/auth/users'
+2025-09-07 00:12:13.765 [parallel-6] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - No matches found
+2025-09-07 00:12:13.765 [parallel-6] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/users/api/v1/auth/users/**', method=PUT}
+2025-09-07 00:12:13.766 [parallel-6] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'PUT /users/api/v1/auth/status/3' doesn't match 'PUT /users/api/v1/auth/users/**'
+2025-09-07 00:12:13.766 [parallel-6] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - No matches found
+2025-09-07 00:12:13.766 [parallel-6] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/users/api/v1/auth/status/**', method=GET}
+2025-09-07 00:12:13.766 [parallel-6] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'PUT /users/api/v1/auth/status/3' doesn't match 'GET /users/api/v1/auth/status/**'
+2025-09-07 00:12:13.766 [parallel-6] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - No matches found
+2025-09-07 00:12:13.766 [parallel-6] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/users/api/v1/auth/status/**', method=PUT}
+2025-09-07 00:12:13.766 [parallel-6] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Checking match of request : '/users/api/v1/auth/status/3'; against '/users/api/v1/auth/status/**'
+2025-09-07 00:12:13.766 [parallel-6] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - matched
+2025-09-07 00:12:13.766 [parallel-6] DEBUG o.s.s.w.s.a.DelegatingReactiveAuthorizationManager - Checking authorization on '/users/api/v1/auth/status/3' using org.springframework.security.authorization.AuthorityReactiveAuthorizationManager@6f1903ea
+2025-09-07 00:12:13.766 [parallel-6] DEBUG o.s.s.w.s.a.AuthorizationWebFilter - Authorization successful
+2025-09-07 00:12:29.918 [parallel-7] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/logout', method=POST}
+2025-09-07 00:12:29.918 [parallel-7] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'PUT /course/2/status/2' doesn't match 'POST /logout'
+2025-09-07 00:12:29.918 [parallel-7] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - No matches found
+2025-09-07 00:12:29.918 [parallel-7] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/users/api/v1/auth/login/**', method=POST}
+2025-09-07 00:12:29.918 [parallel-7] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'PUT /course/2/status/2' doesn't match 'POST /users/api/v1/auth/login/**'
+2025-09-07 00:12:29.918 [parallel-7] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - No matches found
+2025-09-07 00:12:29.918 [parallel-7] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/users/api/v1/auth/refresh/**', method=POST}
+2025-09-07 00:12:29.918 [parallel-7] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'PUT /course/2/status/2' doesn't match 'POST /users/api/v1/auth/refresh/**'
+2025-09-07 00:12:29.918 [parallel-7] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - No matches found
+2025-09-07 00:12:29.919 [parallel-7] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/users/api/v1/auth/register/**', method=POST}
+2025-09-07 00:12:29.919 [parallel-7] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'PUT /course/2/status/2' doesn't match 'POST /users/api/v1/auth/register/**'
+2025-09-07 00:12:29.919 [parallel-7] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - No matches found
+2025-09-07 00:12:29.919 [parallel-7] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/users/api/v1/auth/users/**', method=GET}
+2025-09-07 00:12:29.919 [parallel-7] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'PUT /course/2/status/2' doesn't match 'GET /users/api/v1/auth/users/**'
+2025-09-07 00:12:29.919 [parallel-7] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - No matches found
+2025-09-07 00:12:29.919 [parallel-7] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/users/api/v1/auth/users', method=POST}
+2025-09-07 00:12:29.919 [parallel-7] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'PUT /course/2/status/2' doesn't match 'POST /users/api/v1/auth/users'
+2025-09-07 00:12:29.919 [parallel-7] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - No matches found
+2025-09-07 00:12:29.919 [parallel-7] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/users/api/v1/auth/users/**', method=PUT}
+2025-09-07 00:12:29.919 [parallel-7] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'PUT /course/2/status/2' doesn't match 'PUT /users/api/v1/auth/users/**'
+2025-09-07 00:12:29.919 [parallel-7] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - No matches found
+2025-09-07 00:12:29.919 [parallel-7] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/users/api/v1/auth/status/**', method=GET}
+2025-09-07 00:12:29.919 [parallel-7] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'PUT /course/2/status/2' doesn't match 'GET /users/api/v1/auth/status/**'
+2025-09-07 00:12:29.919 [parallel-7] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - No matches found
+2025-09-07 00:12:29.919 [parallel-7] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/users/api/v1/auth/status/**', method=PUT}
+2025-09-07 00:12:29.919 [parallel-7] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'PUT /course/2/status/2' doesn't match 'PUT /users/api/v1/auth/status/**'
+2025-09-07 00:12:29.919 [parallel-7] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - No matches found
+2025-09-07 00:12:29.919 [parallel-7] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/users/api/v1/auth/deleted/{userId}', method=DELETE}
+2025-09-07 00:12:29.919 [parallel-7] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'PUT /course/2/status/2' doesn't match 'DELETE /users/api/v1/auth/deleted/{userId}'
+2025-09-07 00:12:29.919 [parallel-7] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - No matches found
+2025-09-07 00:12:29.919 [parallel-7] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/users/api/v1/auth/deleted/{userId}', method=GET}
+2025-09-07 00:12:29.919 [parallel-7] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'PUT /course/2/status/2' doesn't match 'GET /users/api/v1/auth/deleted/{userId}'
+2025-09-07 00:12:29.919 [parallel-7] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - No matches found
+2025-09-07 00:12:29.919 [parallel-7] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/users/api/v1/auth/reset-password/{user-Id}', method=POST}
+2025-09-07 00:12:29.919 [parallel-7] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'PUT /course/2/status/2' doesn't match 'POST /users/api/v1/auth/reset-password/{user-Id}'
+2025-09-07 00:12:29.919 [parallel-7] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - No matches found
+2025-09-07 00:12:29.919 [parallel-7] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/users/api/v1/auth/reset-password/{user-Id}', method=PUT}
+2025-09-07 00:12:29.919 [parallel-7] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'PUT /course/2/status/2' doesn't match 'PUT /users/api/v1/auth/reset-password/{user-Id}'
+2025-09-07 00:12:29.919 [parallel-7] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - No matches found
+2025-09-07 00:12:29.919 [parallel-7] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/.well-known/**', method=null}
+2025-09-07 00:12:29.919 [parallel-7] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'PUT /course/2/status/2' doesn't match 'null /.well-known/**'
+2025-09-07 00:12:29.919 [parallel-7] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - No matches found
+2025-09-07 00:12:29.919 [parallel-7] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/swagger-ui/**', method=null}
+2025-09-07 00:12:29.919 [parallel-7] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'PUT /course/2/status/2' doesn't match 'null /swagger-ui/**'
+2025-09-07 00:12:29.919 [parallel-7] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/v3/api-docs/**', method=null}
+2025-09-07 00:12:29.919 [parallel-7] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'PUT /course/2/status/2' doesn't match 'null /v3/api-docs/**'
+2025-09-07 00:12:29.919 [parallel-7] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - No matches found
+2025-09-07 00:12:29.919 [parallel-7] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/api/v1/course/**', method=GET}
+2025-09-07 00:12:29.919 [parallel-7] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'PUT /course/2/status/2' doesn't match 'GET /api/v1/course/**'
+2025-09-07 00:12:29.919 [parallel-7] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/courses/**', method=GET}
+2025-09-07 00:12:29.919 [parallel-7] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'PUT /course/2/status/2' doesn't match 'GET /courses/**'
+2025-09-07 00:12:29.919 [parallel-7] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - No matches found
+2025-09-07 00:12:29.919 [parallel-7] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/api/v1/course/**', method=POST}
+2025-09-07 00:12:29.919 [parallel-7] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'PUT /course/2/status/2' doesn't match 'POST /api/v1/course/**'
+2025-09-07 00:12:29.919 [parallel-7] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/courses/**', method=POST}
+2025-09-07 00:12:29.919 [parallel-7] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'PUT /course/2/status/2' doesn't match 'POST /courses/**'
+2025-09-07 00:12:29.919 [parallel-7] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - No matches found
+2025-09-07 00:12:29.919 [parallel-7] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/api/v1/course/**', method=PUT}
+2025-09-07 00:12:29.919 [parallel-7] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'PUT /course/2/status/2' doesn't match 'PUT /api/v1/course/**'
+2025-09-07 00:12:29.919 [parallel-7] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/courses/**', method=PUT}
+2025-09-07 00:12:29.919 [parallel-7] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'PUT /course/2/status/2' doesn't match 'PUT /courses/**'
+2025-09-07 00:12:29.919 [parallel-7] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - No matches found
+2025-09-07 00:12:29.919 [parallel-7] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/api/v1/course/{course_Id}/status', method=PUT}
+2025-09-07 00:12:29.919 [parallel-7] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'PUT /course/2/status/2' doesn't match 'PUT /api/v1/course/{course_Id}/status'
+2025-09-07 00:12:29.919 [parallel-7] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/courses/**', method=PUT}
+2025-09-07 00:12:29.919 [parallel-7] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'PUT /course/2/status/2' doesn't match 'PUT /courses/**'
+2025-09-07 00:12:29.919 [parallel-7] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - No matches found
+2025-09-07 00:12:29.920 [parallel-7] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/api/v1/course/**', method=DELETE}
+2025-09-07 00:12:29.920 [parallel-7] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'PUT /course/2/status/2' doesn't match 'DELETE /api/v1/course/**'
+2025-09-07 00:12:29.920 [parallel-7] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - Trying to match using PathMatcherServerWebExchangeMatcher{pattern='/courses/**', method=DELETE}
+2025-09-07 00:12:29.920 [parallel-7] DEBUG o.s.s.w.s.u.m.PathPatternParserServerWebExchangeMatcher - Request 'PUT /course/2/status/2' doesn't match 'DELETE /courses/**'
+2025-09-07 00:12:29.920 [parallel-7] DEBUG o.s.s.w.s.u.m.OrServerWebExchangeMatcher - No matches found
+2025-09-07 00:12:29.920 [parallel-7] DEBUG o.s.s.w.s.a.DelegatingReactiveAuthorizationManager - Checking authorization on '/course/2/status/2' using org.springframework.security.authorization.AuthenticatedReactiveAuthorizationManager@496ec0f1
+2025-09-07 00:12:29.920 [parallel-7] DEBUG o.s.s.w.s.a.AuthorizationWebFilter - Authorization successful

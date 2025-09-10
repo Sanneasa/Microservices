@@ -1,0 +1,16 @@
+
+services:
+  messenger_spring:
+    image: postgres
+    container_name: co_spring_cont
+    ports:
+      - "5440:5432"
+    environment:
+      - POSTGRES_USER=course_spring
+      - POSTGRES_PASSWORD=course_spring123
+      - POSTGRES_DB=coursedb
+    volumes:
+      - messenger_vol:/var/lib/postgresql/data
+volumes:
+  messenger_vol:
+    driver: local

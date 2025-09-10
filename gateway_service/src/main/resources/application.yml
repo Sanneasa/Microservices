@@ -1,0 +1,100 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: gateway-service
+  main:
+    allow-bean-definition-overriding: true
+  cloud:
+    gateway:
+      discovery:
+        locator:
+          enabled: true
+          lower-case-service-id: true
+      routes:
+        # Authentication routes - no auth required
+        - id: user-management-auth
+          uri: lb://trainee-assignment
+          predicates:
+            - Path=/api/v1/auth/**
+          filters:
+            - AddRequestHeader=X-Gateway-Request, true
+
+        # User management with auth prefix stripping
+        - id: user-management-users
+          uri: lb://trainee-assignment
+          predicates:
+            - Path=/users/api/v1/**
+          filters:
+            - StripPrefix=1
+            - AddRequestHeader=X-Gateway-Request, true
+
+        # Course management with auth prefix stripping
+        - id: course-management-courses
+          uri: lb://course-management
+          predicates:
+            - Path=/courses/api/v1/**
+          filters:
+            - StripPrefix=1
+            - AddRequestHeader=X-Gateway-Request, true
+
+        # Direct user management routes
+        - id: user-management-direct
+          uri: lb://trainee-assignment
+          predicates:
+            - Path=/api/v1/users/**
+          filters:
+            - AddRequestHeader=X-Gateway-Request, true
+
+        # Direct course management routes
+        - id: course-management-direct
+          uri: lb://course-management
+          predicates:
+            - Path=/api/v1/course/**
+          filters:
+            - AddRequestHeader=X-Gateway-Request, true
+
+  security:
+    oauth2:
+      resource server:
+        jwt:
+          # Use service discovery in production
+          jwk-set-uri: http://localhost:8070/.well-known/jwks.json
+          # Alternative for production: lb://trainee-assignment/.well-known/jwks.json
+
+services:
+  user-management:
+    name: trainee-assignment
+
+eureka:
+  client:
+    register-with-eureka: true
+    fetch-registry: true
+    service-url:
+      defaultZone: http://localhost:8761/eureka/
+  instance:
+    prefer-ip-address: true
+    metadata-map:
+      zone: default
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,metrics
+  endpoint:
+    health:
+      show-details: always
+
+logging:
+  file:
+    name: logs/application.log
+  level:
+    com.example.trainee_assignment: DEBUG
+    org.springframework.security: DEBUG
+    org.hibernate.SQL: DEBUG
+    org.hibernate.type.descriptor.sql.BasicBinder: TRACE
+  pattern:
+    console: "%clr(%d{yyyy-MM-dd HH:mm:ss.SSS}){faint} %clr(%5p) %clr(${PID:- }){magenta} %clr(---){faint} %clr([%15.15t]){faint} %clr(%-40.40logger{39}){cyan} %clr(:){faint} %m%n%wEx"
+    file: "%d{yyyy-MM-dd HH:mm:ss.SSS} [%thread] %-5level %logger{36} - %msg%n"

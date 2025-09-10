@@ -1,0 +1,43 @@
+2025-09-01 11:46:09.805 [main] INFO  o.s.s.web.DefaultSecurityFilterChain - Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@7f5179be, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@4295b0b8, org.springframework.security.web.context.SecurityContextHolderFilter@2fd1f0e4, org.springframework.security.web.header.HeaderWriterFilter@5d7a274e, org.springframework.web.filter.CorsFilter@ab8b1ef, com.example.trainee_assignment.configs.security.JwtAuthFilter@340b4f07, org.springframework.security.web.authentication.logout.LogoutFilter@7b3d759f, org.springframework.security.oauth2.server.resource.web.authentication.BearerTokenAuthenticationFilter@79462469, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@612c4c10, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@224bff6, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@3413effc, org.springframework.security.web.session.SessionManagementFilter@6870f52a, org.springframework.security.web.access.ExceptionTranslationFilter@545c3628, org.springframework.security.web.access.intercept.AuthorizationFilter@2f29400e]
+2025-09-01 11:47:12.017 [http-nio-8070-exec-1] DEBUG o.s.security.web.FilterChainProxy - Securing POST /users/api/v1/auth/register
+2025-09-01 11:47:45.844 [http-nio-8070-exec-3] DEBUG o.s.security.web.FilterChainProxy - Securing POST /users/api/v1/auth/register
+2025-09-01 11:47:49.880 [http-nio-8070-exec-4] DEBUG o.s.security.web.FilterChainProxy - Securing POST /users/api/v1/auth/register
+2025-09-01 11:48:57.154 [http-nio-8070-exec-6] DEBUG o.s.security.web.FilterChainProxy - Securing POST /users/api/v1/auth/login
+2025-09-01 11:49:23.322 [http-nio-8070-exec-8] DEBUG o.s.security.web.FilterChainProxy - Securing POST /users/api/v1/auth/login
+2025-09-01 11:49:24.542 [http-nio-8070-exec-9] DEBUG o.s.security.web.FilterChainProxy - Securing POST /users/api/v1/auth/login
+2025-09-01 11:49:33.524 [http-nio-8070-exec-10] DEBUG o.s.security.web.FilterChainProxy - Securing POST /users/api/v1/auth/login
+2025-09-01 11:49:34.208 [http-nio-8070-exec-2] DEBUG o.s.security.web.FilterChainProxy - Securing POST /users/api/v1/auth/login
+2025-09-01 11:49:53.357 [http-nio-8070-exec-1] DEBUG o.s.security.web.FilterChainProxy - Securing POST /api/v1/auth/login
+2025-09-01 11:49:53.359 [http-nio-8070-exec-1] DEBUG o.s.s.w.a.AnonymousAuthenticationFilter - Set SecurityContextHolder to anonymous SecurityContext
+2025-09-01 11:49:53.360 [http-nio-8070-exec-1] DEBUG o.s.security.web.FilterChainProxy - Secured POST /api/v1/auth/login
+2025-09-01 11:49:53.562 [http-nio-8070-exec-1] DEBUG o.s.s.a.d.DaoAuthenticationProvider - Authenticated user
+2025-09-01 11:51:30.523 [http-nio-8070-exec-5] DEBUG o.s.security.web.FilterChainProxy - Securing POST /api/v1/auth/login
+2025-09-01 11:51:30.524 [http-nio-8070-exec-5] DEBUG o.s.s.w.a.AnonymousAuthenticationFilter - Set SecurityContextHolder to anonymous SecurityContext
+2025-09-01 11:51:30.524 [http-nio-8070-exec-5] DEBUG o.s.security.web.FilterChainProxy - Secured POST /api/v1/auth/login
+2025-09-01 11:51:30.624 [http-nio-8070-exec-5] DEBUG o.s.s.a.d.DaoAuthenticationProvider - Authenticated user
+2025-09-01 11:52:32.485 [http-nio-8070-exec-6] DEBUG o.s.security.web.FilterChainProxy - Securing GET /.well-known/jwks.json
+2025-09-01 11:52:32.486 [http-nio-8070-exec-6] DEBUG o.s.s.w.a.AnonymousAuthenticationFilter - Set SecurityContextHolder to anonymous SecurityContext
+2025-09-01 11:52:32.486 [http-nio-8070-exec-6] DEBUG o.s.security.web.FilterChainProxy - Secured GET /.well-known/jwks.json
+2025-09-01 11:52:32.508 [http-nio-8070-exec-8] DEBUG o.s.security.web.FilterChainProxy - Securing POST /api/v1/auth/validate-token
+2025-09-01 11:52:32.513 [http-nio-8070-exec-8] DEBUG o.s.s.o.s.r.a.JwtAuthenticationProvider - Authenticated token
+2025-09-01 11:52:32.513 [http-nio-8070-exec-8] DEBUG o.s.s.o.s.r.w.a.BearerTokenAuthenticationFilter - Set SecurityContextHolder to JwtAuthenticationToken [Principal=org.springframework.security.oauth2.jwt.Jwt@537858c0, Credentials=[PROTECTED], Authenticated=true, Details=WebAuthenticationDetails [RemoteIpAddress=172.16.12.68, SessionId=null], Granted Authorities=[SCOPE_USER]]
+2025-09-01 11:52:32.513 [http-nio-8070-exec-8] DEBUG o.s.security.web.FilterChainProxy - Secured POST /api/v1/auth/validate-token
+2025-09-01 11:52:32.516 [http-nio-8070-exec-8] DEBUG o.s.s.o.s.r.a.JwtAuthenticationProvider - Authenticated token
+2025-09-01 11:52:51.472 [http-nio-8070-exec-9] DEBUG o.s.security.web.FilterChainProxy - Securing POST /api/v1/auth/validate-token
+2025-09-01 11:52:51.478 [http-nio-8070-exec-9] DEBUG o.s.s.o.s.r.a.JwtAuthenticationProvider - Authenticated token
+2025-09-01 11:52:51.478 [http-nio-8070-exec-9] DEBUG o.s.s.o.s.r.w.a.BearerTokenAuthenticationFilter - Set SecurityContextHolder to JwtAuthenticationToken [Principal=org.springframework.security.oauth2.jwt.Jwt@537858c0, Credentials=[PROTECTED], Authenticated=true, Details=WebAuthenticationDetails [RemoteIpAddress=172.16.12.68, SessionId=null], Granted Authorities=[SCOPE_USER]]
+2025-09-01 11:52:51.478 [http-nio-8070-exec-9] DEBUG o.s.security.web.FilterChainProxy - Secured POST /api/v1/auth/validate-token
+2025-09-01 11:52:51.480 [http-nio-8070-exec-9] DEBUG o.s.s.o.s.r.a.JwtAuthenticationProvider - Authenticated token
+2025-09-01 11:53:31.429 [http-nio-8070-exec-10] DEBUG o.s.security.web.FilterChainProxy - Securing POST /api/v1/auth/validate-token
+2025-09-01 11:53:31.434 [http-nio-8070-exec-10] DEBUG o.s.s.o.s.r.a.JwtAuthenticationProvider - Authenticated token
+2025-09-01 11:53:31.434 [http-nio-8070-exec-10] DEBUG o.s.s.o.s.r.w.a.BearerTokenAuthenticationFilter - Set SecurityContextHolder to JwtAuthenticationToken [Principal=org.springframework.security.oauth2.jwt.Jwt@537858c0, Credentials=[PROTECTED], Authenticated=true, Details=WebAuthenticationDetails [RemoteIpAddress=172.16.12.68, SessionId=null], Granted Authorities=[SCOPE_USER]]
+2025-09-01 11:53:31.434 [http-nio-8070-exec-10] DEBUG o.s.security.web.FilterChainProxy - Secured POST /api/v1/auth/validate-token
+2025-09-01 11:53:31.436 [http-nio-8070-exec-10] DEBUG o.s.s.o.s.r.a.JwtAuthenticationProvider - Authenticated token
+2025-09-01 11:53:36.549 [http-nio-8070-exec-1] DEBUG o.s.security.web.FilterChainProxy - Securing POST /api/v1/auth/validate-token
+2025-09-01 11:53:36.553 [http-nio-8070-exec-1] DEBUG o.s.s.o.s.r.a.JwtAuthenticationProvider - Authenticated token
+2025-09-01 11:53:36.553 [http-nio-8070-exec-1] DEBUG o.s.s.o.s.r.w.a.BearerTokenAuthenticationFilter - Set SecurityContextHolder to JwtAuthenticationToken [Principal=org.springframework.security.oauth2.jwt.Jwt@537858c0, Credentials=[PROTECTED], Authenticated=true, Details=WebAuthenticationDetails [RemoteIpAddress=172.16.12.68, SessionId=null], Granted Authorities=[SCOPE_USER]]
+2025-09-01 11:53:36.553 [http-nio-8070-exec-1] DEBUG o.s.security.web.FilterChainProxy - Secured POST /api/v1/auth/validate-token
+2025-09-01 11:53:36.563 [http-nio-8070-exec-1] DEBUG o.s.s.o.s.r.a.JwtAuthenticationProvider - Authenticated token
+2025-09-01 13:05:49.834 [http-nio-8070-exec-4] DEBUG o.s.security.web.FilterChainProxy - Securing POST /api/v1/auth/register
+2025-09-01 13:05:49.835 [http-nio-8070-exec-4] DEBUG o.s.s.w.a.AnonymousAuthenticationFilter - Set SecurityContextHolder to anonymous SecurityContext
+2025-09-01 13:05:49.835 [http-nio-8070-exec-4] DEBUG o.s.security.web.FilterChainProxy - Secured POST /api/v1/auth/register

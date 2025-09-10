@@ -1,0 +1,278 @@
+2025-09-07 00:00:19.549 [DiscoveryClient-CacheRefreshExecutor-0] DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2025-09-07 00:00:19.549 [DiscoveryClient-HeartbeatExecutor-0] DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/TRAINEE-ASSIGNMENT/192.168.1.9:trainee-assignment:8070?status=UP&lastDirtyTimestamp=1757176458930
+2025-09-07 00:00:19.550 [DiscoveryClient-HeartbeatExecutor-0] DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2025-09-07 00:00:19.550 [DiscoveryClient-CacheRefreshExecutor-0] DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2025-09-07 00:00:19.554 [DiscoveryClient-HeartbeatExecutor-0] DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2025-09-07 00:00:19.554 [DiscoveryClient-CacheRefreshExecutor-0] DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2025-09-07 00:00:19.555 [DiscoveryClient-CacheRefreshExecutor-0] DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2025-09-07 00:00:49.561 [DiscoveryClient-HeartbeatExecutor-0] DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/TRAINEE-ASSIGNMENT/192.168.1.9:trainee-assignment:8070?status=UP&lastDirtyTimestamp=1757176458930
+2025-09-07 00:00:49.561 [DiscoveryClient-CacheRefreshExecutor-0] DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2025-09-07 00:00:49.561 [DiscoveryClient-CacheRefreshExecutor-0] DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2025-09-07 00:00:49.561 [DiscoveryClient-HeartbeatExecutor-0] DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2025-09-07 00:00:49.565 [DiscoveryClient-CacheRefreshExecutor-0] DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2025-09-07 00:00:49.565 [DiscoveryClient-HeartbeatExecutor-0] DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2025-09-07 00:00:49.565 [DiscoveryClient-CacheRefreshExecutor-0] DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2025-09-07 00:01:19.567 [DiscoveryClient-CacheRefreshExecutor-0] DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2025-09-07 00:01:19.567 [DiscoveryClient-HeartbeatExecutor-0] DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/TRAINEE-ASSIGNMENT/192.168.1.9:trainee-assignment:8070?status=UP&lastDirtyTimestamp=1757176458930
+2025-09-07 00:01:19.567 [DiscoveryClient-CacheRefreshExecutor-0] DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2025-09-07 00:01:19.567 [DiscoveryClient-HeartbeatExecutor-0] DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2025-09-07 00:01:19.571 [DiscoveryClient-HeartbeatExecutor-0] DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2025-09-07 00:01:19.571 [DiscoveryClient-CacheRefreshExecutor-0] DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2025-09-07 00:01:19.571 [DiscoveryClient-CacheRefreshExecutor-0] DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2025-09-07 00:01:49.578 [DiscoveryClient-CacheRefreshExecutor-0] DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2025-09-07 00:01:49.579 [DiscoveryClient-CacheRefreshExecutor-0] DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2025-09-07 00:01:49.583 [DiscoveryClient-CacheRefreshExecutor-0] DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2025-09-07 00:01:49.584 [DiscoveryClient-CacheRefreshExecutor-0] DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2025-09-07 00:01:49.590 [DiscoveryClient-HeartbeatExecutor-0] DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/TRAINEE-ASSIGNMENT/192.168.1.9:trainee-assignment:8070?status=UP&lastDirtyTimestamp=1757176458930
+2025-09-07 00:01:49.600 [DiscoveryClient-HeartbeatExecutor-0] DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2025-09-07 00:01:49.602 [DiscoveryClient-HeartbeatExecutor-0] DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2025-09-07 00:02:19.588 [DiscoveryClient-CacheRefreshExecutor-0] DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2025-09-07 00:02:19.589 [DiscoveryClient-CacheRefreshExecutor-0] DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2025-09-07 00:02:19.592 [DiscoveryClient-CacheRefreshExecutor-0] DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2025-09-07 00:02:19.593 [DiscoveryClient-CacheRefreshExecutor-0] DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2025-09-07 00:02:19.606 [DiscoveryClient-HeartbeatExecutor-0] DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/TRAINEE-ASSIGNMENT/192.168.1.9:trainee-assignment:8070?status=UP&lastDirtyTimestamp=1757176458930
+2025-09-07 00:02:19.606 [DiscoveryClient-HeartbeatExecutor-0] DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2025-09-07 00:02:19.608 [DiscoveryClient-HeartbeatExecutor-0] DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2025-09-07 00:02:49.608 [DiscoveryClient-CacheRefreshExecutor-0] DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2025-09-07 00:02:49.608 [DiscoveryClient-CacheRefreshExecutor-0] DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2025-09-07 00:02:49.610 [DiscoveryClient-HeartbeatExecutor-0] DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/TRAINEE-ASSIGNMENT/192.168.1.9:trainee-assignment:8070?status=UP&lastDirtyTimestamp=1757176458930
+2025-09-07 00:02:49.610 [DiscoveryClient-HeartbeatExecutor-0] DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2025-09-07 00:02:49.612 [DiscoveryClient-CacheRefreshExecutor-0] DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2025-09-07 00:02:49.612 [DiscoveryClient-CacheRefreshExecutor-0] DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2025-09-07 00:02:49.614 [DiscoveryClient-HeartbeatExecutor-0] DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2025-09-07 00:03:19.620 [DiscoveryClient-CacheRefreshExecutor-0] DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2025-09-07 00:03:19.620 [DiscoveryClient-HeartbeatExecutor-0] DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/TRAINEE-ASSIGNMENT/192.168.1.9:trainee-assignment:8070?status=UP&lastDirtyTimestamp=1757176458930
+2025-09-07 00:03:19.620 [DiscoveryClient-CacheRefreshExecutor-0] DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2025-09-07 00:03:19.620 [DiscoveryClient-HeartbeatExecutor-0] DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2025-09-07 00:03:19.624 [DiscoveryClient-HeartbeatExecutor-0] DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2025-09-07 00:03:19.624 [DiscoveryClient-CacheRefreshExecutor-0] DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2025-09-07 00:03:19.624 [DiscoveryClient-CacheRefreshExecutor-0] DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2025-09-07 00:03:49.627 [DiscoveryClient-HeartbeatExecutor-0] DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/TRAINEE-ASSIGNMENT/192.168.1.9:trainee-assignment:8070?status=UP&lastDirtyTimestamp=1757176458930
+2025-09-07 00:03:49.627 [DiscoveryClient-HeartbeatExecutor-0] DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2025-09-07 00:03:49.632 [DiscoveryClient-HeartbeatExecutor-0] DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2025-09-07 00:03:49.635 [DiscoveryClient-CacheRefreshExecutor-0] DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2025-09-07 00:03:49.648 [DiscoveryClient-CacheRefreshExecutor-0] DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2025-09-07 00:03:49.649 [DiscoveryClient-CacheRefreshExecutor-0] DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2025-09-07 00:03:49.650 [DiscoveryClient-CacheRefreshExecutor-0] DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2025-09-07 00:04:18.895 [AsyncResolver-bootstrap-executor-0] INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2025-09-07 00:04:19.638 [DiscoveryClient-HeartbeatExecutor-0] DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/TRAINEE-ASSIGNMENT/192.168.1.9:trainee-assignment:8070?status=UP&lastDirtyTimestamp=1757176458930
+2025-09-07 00:04:19.638 [DiscoveryClient-HeartbeatExecutor-0] DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2025-09-07 00:04:19.643 [DiscoveryClient-HeartbeatExecutor-0] DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2025-09-07 00:04:19.654 [DiscoveryClient-CacheRefreshExecutor-0] DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2025-09-07 00:04:19.654 [DiscoveryClient-CacheRefreshExecutor-0] DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2025-09-07 00:04:19.656 [DiscoveryClient-CacheRefreshExecutor-0] DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2025-09-07 00:04:19.656 [DiscoveryClient-CacheRefreshExecutor-0] DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2025-09-07 00:04:49.646 [DiscoveryClient-HeartbeatExecutor-0] DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/TRAINEE-ASSIGNMENT/192.168.1.9:trainee-assignment:8070?status=UP&lastDirtyTimestamp=1757176458930
+2025-09-07 00:04:49.646 [DiscoveryClient-HeartbeatExecutor-0] DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2025-09-07 00:04:49.651 [DiscoveryClient-HeartbeatExecutor-0] DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2025-09-07 00:04:49.659 [DiscoveryClient-CacheRefreshExecutor-0] DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2025-09-07 00:04:49.659 [DiscoveryClient-CacheRefreshExecutor-0] DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2025-09-07 00:04:49.660 [DiscoveryClient-CacheRefreshExecutor-0] DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2025-09-07 00:04:49.660 [DiscoveryClient-CacheRefreshExecutor-0] DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2025-09-07 00:05:19.657 [DiscoveryClient-HeartbeatExecutor-0] DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/TRAINEE-ASSIGNMENT/192.168.1.9:trainee-assignment:8070?status=UP&lastDirtyTimestamp=1757176458930
+2025-09-07 00:05:19.657 [DiscoveryClient-HeartbeatExecutor-0] DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2025-09-07 00:05:19.660 [DiscoveryClient-HeartbeatExecutor-0] DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2025-09-07 00:05:19.663 [DiscoveryClient-CacheRefreshExecutor-0] DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2025-09-07 00:05:19.663 [DiscoveryClient-CacheRefreshExecutor-0] DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2025-09-07 00:05:19.664 [DiscoveryClient-CacheRefreshExecutor-0] DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2025-09-07 00:05:19.664 [DiscoveryClient-CacheRefreshExecutor-0] DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2025-09-07 00:05:49.665 [DiscoveryClient-HeartbeatExecutor-0] DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/TRAINEE-ASSIGNMENT/192.168.1.9:trainee-assignment:8070?status=UP&lastDirtyTimestamp=1757176458930
+2025-09-07 00:05:49.665 [DiscoveryClient-CacheRefreshExecutor-0] DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2025-09-07 00:05:49.665 [DiscoveryClient-CacheRefreshExecutor-0] DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2025-09-07 00:05:49.665 [DiscoveryClient-HeartbeatExecutor-0] DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2025-09-07 00:05:49.668 [DiscoveryClient-CacheRefreshExecutor-0] DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2025-09-07 00:05:49.668 [DiscoveryClient-HeartbeatExecutor-0] DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2025-09-07 00:05:49.668 [DiscoveryClient-CacheRefreshExecutor-0] DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2025-09-07 00:06:19.674 [DiscoveryClient-HeartbeatExecutor-0] DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/TRAINEE-ASSIGNMENT/192.168.1.9:trainee-assignment:8070?status=UP&lastDirtyTimestamp=1757176458930
+2025-09-07 00:06:19.674 [DiscoveryClient-CacheRefreshExecutor-0] DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2025-09-07 00:06:19.674 [DiscoveryClient-HeartbeatExecutor-0] DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2025-09-07 00:06:19.674 [DiscoveryClient-CacheRefreshExecutor-0] DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2025-09-07 00:06:19.678 [DiscoveryClient-HeartbeatExecutor-0] DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2025-09-07 00:06:19.678 [DiscoveryClient-CacheRefreshExecutor-0] DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2025-09-07 00:06:19.678 [DiscoveryClient-CacheRefreshExecutor-0] DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2025-09-07 00:06:49.684 [DiscoveryClient-CacheRefreshExecutor-0] DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2025-09-07 00:06:49.684 [DiscoveryClient-HeartbeatExecutor-0] DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/TRAINEE-ASSIGNMENT/192.168.1.9:trainee-assignment:8070?status=UP&lastDirtyTimestamp=1757176458930
+2025-09-07 00:06:49.685 [DiscoveryClient-HeartbeatExecutor-0] DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2025-09-07 00:06:49.685 [DiscoveryClient-CacheRefreshExecutor-0] DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2025-09-07 00:06:49.689 [DiscoveryClient-CacheRefreshExecutor-0] DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2025-09-07 00:06:49.689 [DiscoveryClient-HeartbeatExecutor-0] DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2025-09-07 00:06:49.689 [DiscoveryClient-CacheRefreshExecutor-0] DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2025-09-07 00:07:10.472 [http-nio-8070-exec-7] DEBUG c.e.t.configs.security.JwtAuthFilter - URI '/api/v1/auth/register' matches public pattern '/api/v1/auth/register'
+2025-09-07 00:07:10.472 [http-nio-8070-exec-7] DEBUG c.e.t.configs.security.JwtAuthFilter - Skipping JWT filter for public endpoint: /api/v1/auth/register
+2025-09-07 00:07:10.473 [http-nio-8070-exec-7] DEBUG o.s.web.servlet.DispatcherServlet - POST "/api/v1/auth/register", parameters={}
+2025-09-07 00:07:10.473 [http-nio-8070-exec-7] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to com.example.trainee_assignment.controllers.AuthController#registerUser(RegisterRequest)
+2025-09-07 00:07:10.488 [http-nio-8070-exec-7] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Read "application/json;charset=UTF-8" to [RegisterRequest(userName=Kang Kay, password=Kang@@2025, confirmedPassword=Kang@@2025, gender=Male, p (truncated)...]
+2025-09-07 00:07:10.523 [http-nio-8070-exec-7] DEBUG org.hibernate.SQL - select ue1_0.id from users ue1_0 where ue1_0.user_name=? fetch first ? rows only
+2025-09-07 00:07:10.532 [http-nio-8070-exec-7] DEBUG org.hibernate.SQL - select ue1_0.id from users ue1_0 where ue1_0.password=? fetch first ? rows only
+2025-09-07 00:07:10.534 [http-nio-8070-exec-7] DEBUG org.hibernate.SQL - select ue1_0.id from users ue1_0 where ue1_0.phone_number=? fetch first ? rows only
+2025-09-07 00:07:10.603 [http-nio-8070-exec-7] DEBUG org.hibernate.SQL - select re1_0.id,re1_0.name from roles re1_0 where re1_0.name='USER'
+2025-09-07 00:07:10.606 [http-nio-8070-exec-7] DEBUG org.hibernate.SQL - select re1_0.id,re1_0.name from roles re1_0 where re1_0.name='ADMIN'
+2025-09-07 00:07:10.607 [http-nio-8070-exec-7] DEBUG org.hibernate.SQL - insert into users (enabled,gender,password,phone_number,user_name) values (?,?,?,?,?)
+2025-09-07 00:07:10.609 [http-nio-8070-exec-7] DEBUG org.hibernate.SQL - insert into users_roles (user_id,role_id) values (?,?)
+2025-09-07 00:07:10.610 [http-nio-8070-exec-7] DEBUG org.hibernate.SQL - insert into users_roles (user_id,role_id) values (?,?)
+2025-09-07 00:07:10.619 [http-nio-8070-exec-7] INFO  o.s.a.r.c.CachingConnectionFactory - Attempting to connect to: localhost:5672
+2025-09-07 00:07:10.644 [http-nio-8070-exec-7] INFO  o.s.a.r.c.CachingConnectionFactory - Created new connection: connectionFactory#4159c66d:0/SimpleConnection@755b0f0e [delegate=amqp://guest@127.0.0.1:5672/, localPort=51792]
+2025-09-07 00:07:10.664 [http-nio-8070-exec-7] INFO  c.e.t.aspect.ControllerLoggerAspect - Method executed successfully : com.example.trainee_assignment.controllers.AuthController.registerUser
+2025-09-07 00:07:10.664 [http-nio-8070-exec-7] INFO  c.e.t.aspect.ControllerLoggerAspect - Return value <201 CREATED Created,ApiResponse(message=Register successfully.., code=201, timestamp=2025-09-07T00:07:10.664832, payload=RegisterResponse(message=You have register successfully, userName=Kang Kay)),[]>
+2025-09-07 00:07:10.664 [http-nio-8070-exec-7] INFO  c.e.t.aspect.ControllerLoggerAspect - ==== REQUEST END ====
+2025-09-07 00:07:10.664 [http-nio-8070-exec-7] INFO  c.e.t.aspect.ControllerLoggerAspect - Method: com.example.trainee_assignment.controllers.AuthController.registerUser execution in 167 ms
+2025-09-07 00:07:10.665 [http-nio-8070-exec-7] DEBUG o.s.w.s.m.m.a.HttpEntityMethodProcessor - Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2025-09-07 00:07:10.665 [http-nio-8070-exec-7] DEBUG o.s.w.s.m.m.a.HttpEntityMethodProcessor - Writing [ApiResponse(message=Register successfully.., code=201, timestamp=2025-09-07T00:07:10.664832, payload (truncated)...]
+2025-09-07 00:07:10.666 [http-nio-8070-exec-7] DEBUG o.s.web.servlet.DispatcherServlet - Completed 201 CREATED
+2025-09-07 00:07:19.695 [DiscoveryClient-HeartbeatExecutor-0] DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/TRAINEE-ASSIGNMENT/192.168.1.9:trainee-assignment:8070?status=UP&lastDirtyTimestamp=1757176458930
+2025-09-07 00:07:19.695 [DiscoveryClient-CacheRefreshExecutor-0] DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2025-09-07 00:07:19.695 [DiscoveryClient-HeartbeatExecutor-0] DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2025-09-07 00:07:19.695 [DiscoveryClient-CacheRefreshExecutor-0] DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2025-09-07 00:07:19.700 [DiscoveryClient-HeartbeatExecutor-0] DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2025-09-07 00:07:19.700 [DiscoveryClient-CacheRefreshExecutor-0] DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2025-09-07 00:07:19.700 [DiscoveryClient-CacheRefreshExecutor-0] DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2025-09-07 00:07:49.704 [DiscoveryClient-HeartbeatExecutor-0] DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/TRAINEE-ASSIGNMENT/192.168.1.9:trainee-assignment:8070?status=UP&lastDirtyTimestamp=1757176458930
+2025-09-07 00:07:49.706 [DiscoveryClient-HeartbeatExecutor-0] DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2025-09-07 00:07:49.706 [DiscoveryClient-CacheRefreshExecutor-0] DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2025-09-07 00:07:49.706 [DiscoveryClient-CacheRefreshExecutor-0] DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2025-09-07 00:07:49.710 [DiscoveryClient-CacheRefreshExecutor-0] DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2025-09-07 00:07:49.710 [DiscoveryClient-HeartbeatExecutor-0] DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2025-09-07 00:07:49.711 [DiscoveryClient-CacheRefreshExecutor-0] DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2025-09-07 00:08:19.717 [DiscoveryClient-HeartbeatExecutor-0] DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/TRAINEE-ASSIGNMENT/192.168.1.9:trainee-assignment:8070?status=UP&lastDirtyTimestamp=1757176458930
+2025-09-07 00:08:19.717 [DiscoveryClient-CacheRefreshExecutor-0] DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2025-09-07 00:08:19.717 [DiscoveryClient-CacheRefreshExecutor-0] DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2025-09-07 00:08:19.717 [DiscoveryClient-HeartbeatExecutor-0] DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2025-09-07 00:08:19.721 [DiscoveryClient-HeartbeatExecutor-0] DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2025-09-07 00:08:19.721 [DiscoveryClient-CacheRefreshExecutor-0] DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2025-09-07 00:08:19.721 [DiscoveryClient-CacheRefreshExecutor-0] DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2025-09-07 00:08:41.385 [http-nio-8070-exec-9] DEBUG c.e.t.configs.security.JwtAuthFilter - URI '/api/v1/auth/login' matches public pattern '/api/v1/auth/login'
+2025-09-07 00:08:41.385 [http-nio-8070-exec-9] DEBUG c.e.t.configs.security.JwtAuthFilter - Skipping JWT filter for public endpoint: /api/v1/auth/login
+2025-09-07 00:08:41.385 [http-nio-8070-exec-9] DEBUG o.s.web.servlet.DispatcherServlet - POST "/api/v1/auth/login", parameters={}
+2025-09-07 00:08:41.386 [http-nio-8070-exec-9] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to com.example.trainee_assignment.controllers.AuthController#login(LoginRequest)
+2025-09-07 00:08:41.387 [http-nio-8070-exec-9] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Read "application/json;charset=UTF-8" to [LoginRequest(userName=Kang Kay, password=Kang@@2025)]
+2025-09-07 00:08:41.390 [http-nio-8070-exec-9] INFO  c.e.t.services.impl.AuthServiceImpl - Access Token :org.springframework.security.oauth2.jwt.NimbusJwtEncoder@15e8918
+2025-09-07 00:08:41.390 [http-nio-8070-exec-9] INFO  c.e.t.services.impl.AuthServiceImpl - Refresh Token :org.springframework.security.oauth2.jwt.NimbusJwtEncoder@5d18255a
+2025-09-07 00:08:41.404 [http-nio-8070-exec-9] DEBUG org.hibernate.SQL - select ue1_0.id,ue1_0.enabled,ue1_0.gender,ue1_0.password,ue1_0.phone_number,ue1_0.user_name from users ue1_0 where ue1_0.user_name=?
+2025-09-07 00:08:41.408 [http-nio-8070-exec-9] DEBUG org.hibernate.SQL - select rel1_0.user_id,rel1_1.id,rel1_1.name from users_roles rel1_0 join roles rel1_1 on rel1_1.id=rel1_0.role_id where rel1_0.user_id=?
+2025-09-07 00:08:41.504 [http-nio-8070-exec-9] INFO  c.e.t.services.impl.AuthServiceImpl - Auth:[ROLE_USER, ROLE_ADMIN]
+2025-09-07 00:08:41.504 [http-nio-8070-exec-9] INFO  c.e.t.services.impl.AuthServiceImpl - Authorities:ROLE_USER
+2025-09-07 00:08:41.504 [http-nio-8070-exec-9] INFO  c.e.t.services.impl.AuthServiceImpl - Authorities:ROLE_ADMIN
+2025-09-07 00:08:41.504 [http-nio-8070-exec-9] INFO  c.e.t.services.impl.AuthServiceImpl - Scope: USER ADMIN
+2025-09-07 00:08:41.515 [http-nio-8070-exec-9] INFO  c.e.t.services.impl.AuthServiceImpl - AccessToken : eyJraWQiOiI3YmRmYzk3Yy0yNjU5LTQ4MjgtODdkZi04MmVkZmViNDNmY2MiLCJhbGciOiJSUzI1NiJ9.eyJzdWIiOiJBY2Nlc3MgQVBJcyIsImF1ZCI6WyJnYXRld2F5LXNlcnZpY2UiLCJjb3Vyc2Utc2VydmljZSJdLCJzY29wZSI6IlVTRVIgQURNSU4iLCJyb2xlcyI6WyJST0xFX1VTRVIiLCJST0xFX0FETUlOIl0sImlzcyI6IkthbmcgS2F5IiwiaXNBZG1pbiI6dHJ1ZSwiZXhwIjoxNzU3MTc5NDIxLCJpYXQiOjE3NTcxNzg1MjEsImp0aSI6IkthbmcgS2F5IiwiYXV0aG9yaXRpZXMiOlsiUk9MRV9VU0VSIiwiUk9MRV9BRE1JTiJdfQ.j_HRQdI9oTC24s_t0oZkDosV1LHdcf4vTPm9SXiu1nNYak7C9xv-ryyI5Pp4U2czSOI8Pxusl53NuQkBIiuldmbePoz5cYuRbPFfRvEQswdjcaIh9LGSeHf1P6nT7h5UIFJIi2XrhouvSBdmeG29ohxyQN4tcz48zp70GgTUccvYPjXtuBzYCTG3XqFkaW6QWBSI1IX0svRrUeLpaik-XjBhcBa1EWzqCAOG-Bp0-2BMiG5KWFMz3tAn1bzuQYvZIJr8ZvRE3VKHIXf5meMgVGWGxLBDh1lAymzIWoJ8C-Cljka8mMUFkagMKHMap9267_vdUUFVZnCj-ZIK7C5X1w
+2025-09-07 00:08:41.515 [http-nio-8070-exec-9] INFO  c.e.t.services.impl.AuthServiceImpl - Refresh Token : eyJraWQiOiI3YmRmYzk3Yy0yNjU5LTQ4MjgtODdkZi04MmVkZmViNDNmY2MiLCJhbGciOiJSUzI1NiJ9.eyJzdWIiOiJSZWZyZXNoIFRva2VuIiwiYXVkIjpbIk5leHRKcyIsIkhUTUwiLCJDU1MiXSwic2NvcGUiOiJVU0VSIEFETUlOIiwicm9sZXMiOlsiUk9MRV9VU0VSIiwiUk9MRV9BRE1JTiJdLCJpc3MiOiJLYW5nIEtheSIsImlzQWRtaW4iOnRydWUsImV4cCI6MTc1Nzc4MzMyMSwiaWF0IjoxNzU3MTc4NTIxLCJqdGkiOiJLYW5nIEtheSJ9.OY15DqYwO6jCg1dwT_CmAkkBtes3fZ36-Z65mf3wnZIYAtDz33o-eGRDAxWute8fxc8KHUJDoKbUtjiopku-DBgBcvXfy4_8q-dQleNk0sJq4tT4coH8RIeKhAV4VK61P2hqdPeAZqp8Hvv4yP7bOnly8eckP1UYZS9nKM2yzJCZ3LaSItmwchRfJJo7oXF_EV8jcpohNy8-WaCyvmv0YG07plfmqJrM2Czp33HuIWDX6iVumlnz4uimnhmw52GvlF7N_N47A6uG5msx7Q6xbcBtYZzdy9PdlI_7EuLMzieZ7d0bdb_xCgtpMOz7QJSl3zZ-7NvdMMb-orRkmeEdeA
+2025-09-07 00:08:41.522 [http-nio-8070-exec-9] INFO  c.e.t.s.impl.RedisTokenService - ACCESS TOKEN STORED: User=Kang Kay, TTL=899s, Key=valid_token:eyJraWQiOiI3YmRmYz...
+2025-09-07 00:08:41.523 [http-nio-8070-exec-9] INFO  c.e.t.s.impl.RedisTokenService - Token storage VERIFIED in Redis
+2025-09-07 00:08:41.523 [http-nio-8070-exec-9] INFO  c.e.t.s.impl.RedisTokenService - REFRESH TOKEN STORED: User=Kang Kay, TTL=604799s, Key=valid_token:eyJraWQiOiI3YmRmYz...
+2025-09-07 00:08:41.524 [http-nio-8070-exec-9] INFO  c.e.t.s.impl.RedisTokenService - Token storage VERIFIED in Redis
+2025-09-07 00:08:41.524 [http-nio-8070-exec-9] INFO  c.e.t.aspect.ControllerLoggerAspect - Method executed successfully : com.example.trainee_assignment.controllers.AuthController.login
+2025-09-07 00:08:41.524 [http-nio-8070-exec-9] INFO  c.e.t.aspect.ControllerLoggerAspect - Return value <200 OK OK,ApiResponse(message=Login has been successfully..., code=201, timestamp=2025-09-07T00:08:41.524114, payload=AuthResponse(tokenType=Bearer, accessToken=eyJraWQiOiI3YmRmYzk3Yy0yNjU5LTQ4MjgtODdkZi04MmVkZmViNDNmY2MiLCJhbGciOiJSUzI1NiJ9.eyJzdWIiOiJBY2Nlc3MgQVBJcyIsImF1ZCI6WyJnYXRld2F5LXNlcnZpY2UiLCJjb3Vyc2Utc2VydmljZSJdLCJzY29wZSI6IlVTRVIgQURNSU4iLCJyb2xlcyI6WyJST0xFX1VTRVIiLCJST0xFX0FETUlOIl0sImlzcyI6IkthbmcgS2F5IiwiaXNBZG1pbiI6dHJ1ZSwiZXhwIjoxNzU3MTc5NDIxLCJpYXQiOjE3NTcxNzg1MjEsImp0aSI6IkthbmcgS2F5IiwiYXV0aG9yaXRpZXMiOlsiUk9MRV9VU0VSIiwiUk9MRV9BRE1JTiJdfQ.j_HRQdI9oTC24s_t0oZkDosV1LHdcf4vTPm9SXiu1nNYak7C9xv-ryyI5Pp4U2czSOI8Pxusl53NuQkBIiuldmbePoz5cYuRbPFfRvEQswdjcaIh9LGSeHf1P6nT7h5UIFJIi2XrhouvSBdmeG29ohxyQN4tcz48zp70GgTUccvYPjXtuBzYCTG3XqFkaW6QWBSI1IX0svRrUeLpaik-XjBhcBa1EWzqCAOG-Bp0-2BMiG5KWFMz3tAn1bzuQYvZIJr8ZvRE3VKHIXf5meMgVGWGxLBDh1lAymzIWoJ8C-Cljka8mMUFkagMKHMap9267_vdUUFVZnCj-ZIK7C5X1w, refreshToken=eyJraWQiOiI3YmRmYzk3Yy0yNjU5LTQ4MjgtODdkZi04MmVkZmViNDNmY2MiLCJhbGciOiJSUzI1NiJ9.eyJzdWIiOiJSZWZyZXNoIFRva2VuIiwiYXVkIjpbIk5leHRKcyIsIkhUTUwiLCJDU1MiXSwic2NvcGUiOiJVU0VSIEFETUlOIiwicm9sZXMiOlsiUk9MRV9VU0VSIiwiUk9MRV9BRE1JTiJdLCJpc3MiOiJLYW5nIEtheSIsImlzQWRtaW4iOnRydWUsImV4cCI6MTc1Nzc4MzMyMSwiaWF0IjoxNzU3MTc4NTIxLCJqdGkiOiJLYW5nIEtheSJ9.OY15DqYwO6jCg1dwT_CmAkkBtes3fZ36-Z65mf3wnZIYAtDz33o-eGRDAxWute8fxc8KHUJDoKbUtjiopku-DBgBcvXfy4_8q-dQleNk0sJq4tT4coH8RIeKhAV4VK61P2hqdPeAZqp8Hvv4yP7bOnly8eckP1UYZS9nKM2yzJCZ3LaSItmwchRfJJo7oXF_EV8jcpohNy8-WaCyvmv0YG07plfmqJrM2Czp33HuIWDX6iVumlnz4uimnhmw52GvlF7N_N47A6uG5msx7Q6xbcBtYZzdy9PdlI_7EuLMzieZ7d0bdb_xCgtpMOz7QJSl3zZ-7NvdMMb-orRkmeEdeA)),[]>
+2025-09-07 00:08:41.524 [http-nio-8070-exec-9] INFO  c.e.t.aspect.ControllerLoggerAspect - ==== REQUEST END ====
+2025-09-07 00:08:41.524 [http-nio-8070-exec-9] INFO  c.e.t.aspect.ControllerLoggerAspect - Method: com.example.trainee_assignment.controllers.AuthController.login execution in 134 ms
+2025-09-07 00:08:41.524 [http-nio-8070-exec-9] DEBUG o.s.w.s.m.m.a.HttpEntityMethodProcessor - Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2025-09-07 00:08:41.524 [http-nio-8070-exec-9] DEBUG o.s.w.s.m.m.a.HttpEntityMethodProcessor - Writing [ApiResponse(message=Login has been successfully..., code=201, timestamp=2025-09-07T00:08:41.524114,  (truncated)...]
+2025-09-07 00:08:41.525 [http-nio-8070-exec-9] DEBUG o.s.web.servlet.DispatcherServlet - Completed 200 OK
+2025-09-07 00:08:49.723 [DiscoveryClient-CacheRefreshExecutor-0] DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2025-09-07 00:08:49.723 [DiscoveryClient-HeartbeatExecutor-0] DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/TRAINEE-ASSIGNMENT/192.168.1.9:trainee-assignment:8070?status=UP&lastDirtyTimestamp=1757176458930
+2025-09-07 00:08:49.724 [DiscoveryClient-CacheRefreshExecutor-0] DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2025-09-07 00:08:49.724 [DiscoveryClient-HeartbeatExecutor-0] DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2025-09-07 00:08:49.726 [DiscoveryClient-HeartbeatExecutor-0] DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2025-09-07 00:08:49.726 [DiscoveryClient-CacheRefreshExecutor-0] DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2025-09-07 00:08:49.727 [DiscoveryClient-CacheRefreshExecutor-0] DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2025-09-07 00:09:18.901 [AsyncResolver-bootstrap-executor-0] INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2025-09-07 00:09:19.732 [DiscoveryClient-HeartbeatExecutor-0] DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/TRAINEE-ASSIGNMENT/192.168.1.9:trainee-assignment:8070?status=UP&lastDirtyTimestamp=1757176458930
+2025-09-07 00:09:19.732 [DiscoveryClient-CacheRefreshExecutor-0] DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2025-09-07 00:09:19.733 [DiscoveryClient-CacheRefreshExecutor-0] DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2025-09-07 00:09:19.733 [DiscoveryClient-HeartbeatExecutor-0] DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2025-09-07 00:09:19.737 [DiscoveryClient-CacheRefreshExecutor-0] DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2025-09-07 00:09:19.737 [DiscoveryClient-HeartbeatExecutor-0] DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2025-09-07 00:09:19.737 [DiscoveryClient-CacheRefreshExecutor-0] DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2025-09-07 00:09:45.358 [http-nio-8070-exec-1] DEBUG c.e.t.configs.security.JwtAuthFilter - URI '/.well-known/jwks.json' matches public pattern '/.well-known/jwks.json'
+2025-09-07 00:09:45.358 [http-nio-8070-exec-1] DEBUG c.e.t.configs.security.JwtAuthFilter - Skipping JWT filter for public endpoint: /.well-known/jwks.json
+2025-09-07 00:09:45.359 [http-nio-8070-exec-1] DEBUG o.s.web.servlet.DispatcherServlet - GET "/.well-known/jwks.json", parameters={}
+2025-09-07 00:09:45.359 [http-nio-8070-exec-1] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to com.example.trainee_assignment.controllers.JwkSetController#keys()
+2025-09-07 00:09:45.359 [http-nio-8070-exec-1] INFO  c.e.t.aspect.ControllerLoggerAspect - Method executed successfully : com.example.trainee_assignment.controllers.JwkSetController.keys
+2025-09-07 00:09:45.359 [http-nio-8070-exec-1] INFO  c.e.t.aspect.ControllerLoggerAspect - Return value {keys=[{kty=RSA, e=AQAB, kid=7bdfc97c-2659-4828-87df-82edfeb43fcc, n=kxMaXlxqJwRxX9zOLQb9wSRRGVSOlMQ8RjtxM96ALGqWcsdrShW4ci1gh-tCWRqLy3Zt0iuTCGy8aZO9u4-xiCxtFdqX1oFx13hAvu3Dp7ywOGA_wPDm4bu_5A36BpBgMzmWAyoMVnX7qEHfsduHSiz6lBiba6mg5cmsh9T2NNo-dsP3BkhRQPOfBOuzlkoe9IoVBrLlbfsSIOfJGXDj2OX6t5ithZ3BVPnXmVQ8Eps874N-odBfktr2olreWTi4i8mlVNwxAHCzSJ9fyCBsYAFBAeSeMP9JXLoL4XGYJU7l3ZBf0lDBgVupSh1Abxgqz7WvLVhMEQwEB9yX-cKo_Q}]}
+2025-09-07 00:09:45.359 [http-nio-8070-exec-1] INFO  c.e.t.aspect.ControllerLoggerAspect - ==== REQUEST END ====
+2025-09-07 00:09:45.359 [http-nio-8070-exec-1] INFO  c.e.t.aspect.ControllerLoggerAspect - Method: com.example.trainee_assignment.controllers.JwkSetController.keys execution in 0 ms
+2025-09-07 00:09:45.359 [http-nio-8070-exec-1] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2025-09-07 00:09:45.359 [http-nio-8070-exec-1] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Writing [{keys=[{kty=RSA, e=AQAB, kid=7bdfc97c-2659-4828-87df-82edfeb43fcc, n=kxMaXlxqJwRxX9zOLQb9wSRRGVSOlMQ (truncated)...]
+2025-09-07 00:09:45.360 [http-nio-8070-exec-1] DEBUG o.s.web.servlet.DispatcherServlet - Completed 200 OK
+2025-09-07 00:09:49.741 [DiscoveryClient-HeartbeatExecutor-0] DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/TRAINEE-ASSIGNMENT/192.168.1.9:trainee-assignment:8070?status=UP&lastDirtyTimestamp=1757176458930
+2025-09-07 00:09:49.741 [DiscoveryClient-CacheRefreshExecutor-0] DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2025-09-07 00:09:49.741 [DiscoveryClient-HeartbeatExecutor-0] DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2025-09-07 00:09:49.741 [DiscoveryClient-CacheRefreshExecutor-0] DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2025-09-07 00:09:49.745 [DiscoveryClient-HeartbeatExecutor-0] DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2025-09-07 00:09:49.745 [DiscoveryClient-CacheRefreshExecutor-0] DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2025-09-07 00:09:49.745 [DiscoveryClient-CacheRefreshExecutor-0] DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2025-09-07 00:10:19.749 [DiscoveryClient-HeartbeatExecutor-0] DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/TRAINEE-ASSIGNMENT/192.168.1.9:trainee-assignment:8070?status=UP&lastDirtyTimestamp=1757176458930
+2025-09-07 00:10:19.749 [DiscoveryClient-CacheRefreshExecutor-0] DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2025-09-07 00:10:19.749 [DiscoveryClient-HeartbeatExecutor-0] DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2025-09-07 00:10:19.749 [DiscoveryClient-CacheRefreshExecutor-0] DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2025-09-07 00:10:19.752 [DiscoveryClient-HeartbeatExecutor-0] DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2025-09-07 00:10:19.752 [DiscoveryClient-CacheRefreshExecutor-0] DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2025-09-07 00:10:19.753 [DiscoveryClient-CacheRefreshExecutor-0] DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2025-09-07 00:10:49.758 [DiscoveryClient-HeartbeatExecutor-0] DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/TRAINEE-ASSIGNMENT/192.168.1.9:trainee-assignment:8070?status=UP&lastDirtyTimestamp=1757176458930
+2025-09-07 00:10:49.758 [DiscoveryClient-CacheRefreshExecutor-0] DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2025-09-07 00:10:49.758 [DiscoveryClient-HeartbeatExecutor-0] DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2025-09-07 00:10:49.758 [DiscoveryClient-CacheRefreshExecutor-0] DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2025-09-07 00:10:49.761 [DiscoveryClient-CacheRefreshExecutor-0] DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2025-09-07 00:10:49.761 [DiscoveryClient-HeartbeatExecutor-0] DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2025-09-07 00:10:49.762 [DiscoveryClient-CacheRefreshExecutor-0] DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2025-09-07 00:11:19.766 [DiscoveryClient-CacheRefreshExecutor-0] DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2025-09-07 00:11:19.766 [DiscoveryClient-HeartbeatExecutor-0] DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/TRAINEE-ASSIGNMENT/192.168.1.9:trainee-assignment:8070?status=UP&lastDirtyTimestamp=1757176458930
+2025-09-07 00:11:19.766 [DiscoveryClient-HeartbeatExecutor-0] DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2025-09-07 00:11:19.766 [DiscoveryClient-CacheRefreshExecutor-0] DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2025-09-07 00:11:19.771 [DiscoveryClient-CacheRefreshExecutor-0] DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2025-09-07 00:11:19.771 [DiscoveryClient-HeartbeatExecutor-0] DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2025-09-07 00:11:19.771 [DiscoveryClient-CacheRefreshExecutor-0] DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2025-09-07 00:11:39.032 [http-nio-8070-exec-3] DEBUG c.e.t.configs.security.JwtAuthFilter - URI '/api/v1/auth/users' is not a public endpoint
+2025-09-07 00:11:39.032 [http-nio-8070-exec-3] DEBUG c.e.t.s.impl.RedisTokenService - 🔍 Checking token validity in Redis: valid_token:eyJraWQiOiI3YmRmYz...
+2025-09-07 00:11:39.042 [http-nio-8070-exec-3] INFO  c.e.t.s.impl.RedisTokenService - Token VALID in Redis: User=Kang Kay, expires in 722s
+2025-09-07 00:11:39.046 [http-nio-8070-exec-3] DEBUG c.e.t.configs.security.JwtAuthFilter - Successfully authenticated user: Access APIs for URI: /api/v1/auth/users
+2025-09-07 00:11:39.048 [http-nio-8070-exec-3] DEBUG o.s.web.servlet.DispatcherServlet - GET "/api/v1/auth/users", parameters={}
+2025-09-07 00:11:39.048 [http-nio-8070-exec-3] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to com.example.trainee_assignment.controllers.AuthController#listUser(int, int)
+2025-09-07 00:11:39.065 [http-nio-8070-exec-3] DEBUG org.hibernate.SQL - select ue1_0.id,ue1_0.enabled,ue1_0.gender,ue1_0.password,ue1_0.phone_number,ue1_0.user_name from users ue1_0 order by ue1_0.id desc offset ? rows fetch first ? rows only
+2025-09-07 00:11:39.068 [http-nio-8070-exec-3] DEBUG org.hibernate.SQL - select rel1_0.user_id,rel1_1.id,rel1_1.name from users_roles rel1_0 join roles rel1_1 on rel1_1.id=rel1_0.role_id where rel1_0.user_id=?
+2025-09-07 00:11:39.069 [http-nio-8070-exec-3] DEBUG org.hibernate.SQL - select rel1_0.user_id,rel1_1.id,rel1_1.name from users_roles rel1_0 join roles rel1_1 on rel1_1.id=rel1_0.role_id where rel1_0.user_id=?
+2025-09-07 00:11:39.070 [http-nio-8070-exec-3] DEBUG org.hibernate.SQL - select rel1_0.user_id,rel1_1.id,rel1_1.name from users_roles rel1_0 join roles rel1_1 on rel1_1.id=rel1_0.role_id where rel1_0.user_id=?
+2025-09-07 00:11:39.070 [http-nio-8070-exec-3] DEBUG org.hibernate.SQL - select rel1_0.user_id,rel1_1.id,rel1_1.name from users_roles rel1_0 join roles rel1_1 on rel1_1.id=rel1_0.role_id where rel1_0.user_id=?
+2025-09-07 00:11:39.074 [http-nio-8070-exec-3] INFO  c.e.t.aspect.ControllerLoggerAspect - Method executed successfully : com.example.trainee_assignment.controllers.AuthController.listUser
+2025-09-07 00:11:39.074 [http-nio-8070-exec-3] INFO  c.e.t.aspect.ControllerLoggerAspect - Return value <200 OK OK,ApiResponse(message=Users retrieved successfully..., code=200, timestamp=2025-09-07T00:11:39.052017, payload=Page 1 of 1 containing com.example.trainee_assignment.dto.response.FindUserResponse instances),[]>
+2025-09-07 00:11:39.074 [http-nio-8070-exec-3] INFO  c.e.t.aspect.ControllerLoggerAspect - ==== REQUEST END ====
+2025-09-07 00:11:39.074 [http-nio-8070-exec-3] INFO  c.e.t.aspect.ControllerLoggerAspect - Method: com.example.trainee_assignment.controllers.AuthController.listUser execution in 23 ms
+2025-09-07 00:11:39.075 [http-nio-8070-exec-3] DEBUG o.s.w.s.m.m.a.HttpEntityMethodProcessor - Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2025-09-07 00:11:39.075 [http-nio-8070-exec-3] DEBUG o.s.w.s.m.m.a.HttpEntityMethodProcessor - Writing [ApiResponse(message=Users retrieved successfully..., code=200, timestamp=2025-09-07T00:11:39.052017, (truncated)...]
+2025-09-07 00:11:39.081 [http-nio-8070-exec-3] DEBUG o.s.web.servlet.DispatcherServlet - Completed 200 OK
+2025-09-07 00:11:49.777 [DiscoveryClient-HeartbeatExecutor-0] DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/TRAINEE-ASSIGNMENT/192.168.1.9:trainee-assignment:8070?status=UP&lastDirtyTimestamp=1757176458930
+2025-09-07 00:11:49.777 [DiscoveryClient-CacheRefreshExecutor-0] DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2025-09-07 00:11:49.777 [DiscoveryClient-HeartbeatExecutor-0] DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2025-09-07 00:11:49.777 [DiscoveryClient-CacheRefreshExecutor-0] DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2025-09-07 00:11:49.782 [DiscoveryClient-HeartbeatExecutor-0] DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2025-09-07 00:11:49.782 [DiscoveryClient-CacheRefreshExecutor-0] DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2025-09-07 00:11:49.782 [DiscoveryClient-CacheRefreshExecutor-0] DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2025-09-07 00:12:13.772 [http-nio-8070-exec-4] DEBUG c.e.t.configs.security.JwtAuthFilter - URI '/api/v1/auth/status/3' is not a public endpoint
+2025-09-07 00:12:13.772 [http-nio-8070-exec-4] DEBUG c.e.t.s.impl.RedisTokenService - 🔍 Checking token validity in Redis: valid_token:eyJraWQiOiI3YmRmYz...
+2025-09-07 00:12:13.774 [http-nio-8070-exec-4] INFO  c.e.t.s.impl.RedisTokenService - Token VALID in Redis: User=Kang Kay, expires in 687s
+2025-09-07 00:12:13.776 [http-nio-8070-exec-4] DEBUG c.e.t.configs.security.JwtAuthFilter - Successfully authenticated user: Access APIs for URI: /api/v1/auth/status/3
+2025-09-07 00:12:13.777 [http-nio-8070-exec-4] DEBUG o.s.web.servlet.DispatcherServlet - PUT "/api/v1/auth/status/3", parameters={}
+2025-09-07 00:12:13.777 [http-nio-8070-exec-4] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to com.example.trainee_assignment.controllers.AuthController#toggleUserStatus(Integer, EnableDisableRequest)
+2025-09-07 00:12:13.780 [http-nio-8070-exec-4] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Read "application/json;charset=UTF-8" to [EnableDisableRequest(enabled=false)]
+2025-09-07 00:12:13.783 [http-nio-8070-exec-4] DEBUG org.hibernate.SQL - select ue1_0.id,ue1_0.enabled,ue1_0.gender,ue1_0.password,ue1_0.phone_number,ue1_0.user_name from users ue1_0 where ue1_0.id=?
+2025-09-07 00:12:13.786 [http-nio-8070-exec-4] DEBUG org.hibernate.SQL - select rel1_0.user_id,rel1_1.id,rel1_1.name from users_roles rel1_0 join roles rel1_1 on rel1_1.id=rel1_0.role_id where rel1_0.user_id=?
+2025-09-07 00:12:13.796 [http-nio-8070-exec-4] DEBUG org.hibernate.SQL - select ue1_0.id,ue1_0.enabled,ue1_0.gender,ue1_0.password,ue1_0.phone_number,ue1_0.user_name,rel1_0.user_id,rel1_1.id,rel1_1.name from users ue1_0 left join users_roles rel1_0 on ue1_0.id=rel1_0.user_id left join roles rel1_1 on rel1_1.id=rel1_0.role_id where ue1_0.id=?
+2025-09-07 00:12:13.801 [http-nio-8070-exec-4] INFO  c.e.t.aspect.ControllerLoggerAspect - Method executed successfully : com.example.trainee_assignment.controllers.AuthController.toggleUserStatus
+2025-09-07 00:12:13.801 [http-nio-8070-exec-4] INFO  c.e.t.aspect.ControllerLoggerAspect - Return value <200 OK OK,ApiResponse(message=Enabled And Disabled has been successfully..., code=200, timestamp=2025-09-07T00:12:13.801440, payload=FindUserResponse(id=3, userName=Sithong, gender=Male, phoneNumber=0978990334, enabled=false, roles=[USER])),[]>
+2025-09-07 00:12:13.803 [http-nio-8070-exec-4] INFO  c.e.t.aspect.ControllerLoggerAspect - ==== REQUEST END ====
+2025-09-07 00:12:13.803 [http-nio-8070-exec-4] INFO  c.e.t.aspect.ControllerLoggerAspect - Method: com.example.trainee_assignment.controllers.AuthController.toggleUserStatus execution in 23 ms
+2025-09-07 00:12:13.803 [http-nio-8070-exec-4] DEBUG o.s.w.s.m.m.a.HttpEntityMethodProcessor - Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2025-09-07 00:12:13.804 [http-nio-8070-exec-4] DEBUG o.s.w.s.m.m.a.HttpEntityMethodProcessor - Writing [ApiResponse(message=Enabled And Disabled has been successfully..., code=200, timestamp=2025-09-07T00 (truncated)...]
+2025-09-07 00:12:13.804 [http-nio-8070-exec-4] DEBUG o.s.web.servlet.DispatcherServlet - Completed 200 OK
+2025-09-07 00:12:19.787 [DiscoveryClient-HeartbeatExecutor-0] DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/TRAINEE-ASSIGNMENT/192.168.1.9:trainee-assignment:8070?status=UP&lastDirtyTimestamp=1757176458930
+2025-09-07 00:12:19.787 [DiscoveryClient-CacheRefreshExecutor-0] DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2025-09-07 00:12:19.787 [DiscoveryClient-CacheRefreshExecutor-0] DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2025-09-07 00:12:19.787 [DiscoveryClient-HeartbeatExecutor-0] DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2025-09-07 00:12:19.790 [DiscoveryClient-HeartbeatExecutor-0] DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2025-09-07 00:12:19.790 [DiscoveryClient-CacheRefreshExecutor-0] DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2025-09-07 00:12:19.791 [DiscoveryClient-CacheRefreshExecutor-0] DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2025-09-07 00:12:49.796 [DiscoveryClient-CacheRefreshExecutor-0] DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2025-09-07 00:12:49.796 [DiscoveryClient-HeartbeatExecutor-0] DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/TRAINEE-ASSIGNMENT/192.168.1.9:trainee-assignment:8070?status=UP&lastDirtyTimestamp=1757176458930
+2025-09-07 00:12:49.797 [DiscoveryClient-CacheRefreshExecutor-0] DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2025-09-07 00:12:49.797 [DiscoveryClient-HeartbeatExecutor-0] DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2025-09-07 00:12:49.800 [DiscoveryClient-HeartbeatExecutor-0] DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2025-09-07 00:12:49.800 [DiscoveryClient-CacheRefreshExecutor-0] DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2025-09-07 00:12:49.800 [DiscoveryClient-CacheRefreshExecutor-0] DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]

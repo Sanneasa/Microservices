@@ -1,0 +1,43 @@
+# Test Profile Configuration
+server:
+  port: 0  # Random available port
+
+spring:
+  datasource:
+    url: jdbc:h2:mem:testdb;DB_CLOSE_DELAY=-1;DB_CLOSE_ON_EXIT=FALSE
+    username: sa
+    password:
+#    driver-class-name: org.h2.Driver
+
+  h2:
+    console:
+      enabled: true  # Enable H2 console for testing
+
+  jpa:
+    hibernate:
+      ddl-auto: create-drop
+    properties:
+      hibernate:
+        show_sql: true
+        format_sql: true
+
+  # Disable security for easier testing (optional)
+  security:
+    basic:
+      enabled: false
+
+# Test JWT settings
+jwt:
+  secret-key: "test-secret-key-for-testing-purposes-only-not-secure"
+  access-token:
+    expiration: 300000    # 5 minutes
+  refresh-token:
+    expiration: 3600000   # 1 hour
+
+# Test logging
+logging:
+  level:
+    com.example.trainee_assignment: DEBUG
+    org.springframework.security: DEBUG
+    org.hibernate.SQL: DEBUG
+    root: INFO

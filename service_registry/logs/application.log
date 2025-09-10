@@ -1,0 +1,125 @@
+2025-09-07 00:03:47.549 [AsyncResolver-bootstrap-executor-0] INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2025-09-07 00:06:38.414 [background-preinit] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.1.Final
+2025-09-07 00:06:38.427 [main] INFO  c.e.g.GatewayServiceApplication - Starting GatewayServiceApplication using Java 17.0.16 with PID 6670 (/Users/sanneasa/Documents/APD/gateway_service/build/classes/java/main started by sanneasa in /Users/sanneasa/Documents/APD/service_registry)
+2025-09-07 00:06:38.428 [main] INFO  c.e.g.GatewayServiceApplication - No active profile set, falling back to 1 default profile: "default"
+2025-09-07 00:06:38.685 [main] INFO  o.s.cloud.context.scope.GenericScope - BeanFactory id=29bb08b0-958c-3d07-9e5d-ba8adb9c4a43
+2025-09-07 00:06:38.704 [main] WARN  o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'org.springframework.cloud.client.loadbalancer.LoadBalancerAutoConfiguration$DeferringLoadBalancerInterceptorConfig' of type [org.springframework.cloud.client.loadbalancer.LoadBalancerAutoConfiguration$DeferringLoadBalancerInterceptorConfig] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). The currently created BeanPostProcessor [lbRestClientPostProcessor] is declared through a non-static factory method on that class; consider declaring it as static instead.
+2025-09-07 00:06:38.704 [main] WARN  o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'deferringLoadBalancerInterceptor' of type [org.springframework.cloud.client.loadbalancer.DeferringLoadBalancerInterceptor] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected into a currently created BeanPostProcessor [lbRestClientPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies.
+2025-09-07 00:06:38.705 [main] WARN  o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'org.springframework.cloud.client.loadbalancer.reactive.LoadBalancerBeanPostProcessorAutoConfiguration' of type [org.springframework.cloud.client.loadbalancer.reactive.LoadBalancerBeanPostProcessorAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). The currently created BeanPostProcessor [loadBalancerWebClientBuilderBeanPostProcessor] is declared through a non-static factory method on that class; consider declaring it as static instead.
+2025-09-07 00:06:38.705 [main] WARN  o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'org.springframework.cloud.client.loadbalancer.reactive.LoadBalancerBeanPostProcessorAutoConfiguration$ReactorDeferringLoadBalancerFilterConfig' of type [org.springframework.cloud.client.loadbalancer.reactive.LoadBalancerBeanPostProcessorAutoConfiguration$ReactorDeferringLoadBalancerFilterConfig] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected into a currently created BeanPostProcessor [loadBalancerWebClientBuilderBeanPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies.
+2025-09-07 00:06:38.705 [main] WARN  o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'reactorDeferringLoadBalancerExchangeFilterFunction' of type [org.springframework.cloud.client.loadbalancer.reactive.DeferringLoadBalancerExchangeFilterFunction] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected into a currently created BeanPostProcessor [loadBalancerWebClientBuilderBeanPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies.
+2025-09-07 00:06:38.965 [main] INFO  o.s.c.g.r.RouteDefinitionRouteLocator - Loaded RoutePredicateFactory [After]
+2025-09-07 00:06:38.965 [main] INFO  o.s.c.g.r.RouteDefinitionRouteLocator - Loaded RoutePredicateFactory [Before]
+2025-09-07 00:06:38.965 [main] INFO  o.s.c.g.r.RouteDefinitionRouteLocator - Loaded RoutePredicateFactory [Between]
+2025-09-07 00:06:38.965 [main] INFO  o.s.c.g.r.RouteDefinitionRouteLocator - Loaded RoutePredicateFactory [Cookie]
+2025-09-07 00:06:38.965 [main] INFO  o.s.c.g.r.RouteDefinitionRouteLocator - Loaded RoutePredicateFactory [Header]
+2025-09-07 00:06:38.965 [main] INFO  o.s.c.g.r.RouteDefinitionRouteLocator - Loaded RoutePredicateFactory [Host]
+2025-09-07 00:06:38.965 [main] INFO  o.s.c.g.r.RouteDefinitionRouteLocator - Loaded RoutePredicateFactory [Method]
+2025-09-07 00:06:38.965 [main] INFO  o.s.c.g.r.RouteDefinitionRouteLocator - Loaded RoutePredicateFactory [Path]
+2025-09-07 00:06:38.965 [main] INFO  o.s.c.g.r.RouteDefinitionRouteLocator - Loaded RoutePredicateFactory [Query]
+2025-09-07 00:06:38.965 [main] INFO  o.s.c.g.r.RouteDefinitionRouteLocator - Loaded RoutePredicateFactory [ReadBody]
+2025-09-07 00:06:38.965 [main] INFO  o.s.c.g.r.RouteDefinitionRouteLocator - Loaded RoutePredicateFactory [RemoteAddr]
+2025-09-07 00:06:38.965 [main] INFO  o.s.c.g.r.RouteDefinitionRouteLocator - Loaded RoutePredicateFactory [XForwardedRemoteAddr]
+2025-09-07 00:06:38.965 [main] INFO  o.s.c.g.r.RouteDefinitionRouteLocator - Loaded RoutePredicateFactory [Weight]
+2025-09-07 00:06:38.965 [main] INFO  o.s.c.g.r.RouteDefinitionRouteLocator - Loaded RoutePredicateFactory [CloudFoundryRouteService]
+2025-09-07 00:06:39.036 [main] WARN  o.s.c.l.c.LoadBalancerCacheAutoConfiguration$LoadBalancerCaffeineWarnLogger - Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2025-09-07 00:06:39.062 [main] INFO  c.netflix.discovery.DiscoveryClient - Initializing Eureka in region us-east-1
+2025-09-07 00:06:39.063 [main] INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2025-09-07 00:06:39.069 [main] INFO  c.netflix.discovery.DiscoveryClient - Disable delta property : false
+2025-09-07 00:06:39.070 [main] INFO  c.netflix.discovery.DiscoveryClient - Single vip registry refresh property : null
+2025-09-07 00:06:39.070 [main] INFO  c.netflix.discovery.DiscoveryClient - Force full registry fetch : false
+2025-09-07 00:06:39.070 [main] INFO  c.netflix.discovery.DiscoveryClient - Application is null : false
+2025-09-07 00:06:39.070 [main] INFO  c.netflix.discovery.DiscoveryClient - Registered Applications size is zero : true
+2025-09-07 00:06:39.070 [main] INFO  c.netflix.discovery.DiscoveryClient - Application version is -1: true
+2025-09-07 00:06:39.070 [main] INFO  c.netflix.discovery.DiscoveryClient - Getting all instance registry info from the eureka server
+2025-09-07 00:06:39.186 [main] INFO  c.netflix.discovery.DiscoveryClient - The response status is 200
+2025-09-07 00:06:39.187 [main] INFO  c.netflix.discovery.DiscoveryClient - Starting heartbeat executor: renew interval is: 30
+2025-09-07 00:06:39.188 [main] INFO  c.n.discovery.InstanceInfoReplicator - InstanceInfoReplicator onDemand update allowed rate per min is 4
+2025-09-07 00:06:39.189 [main] INFO  c.netflix.discovery.DiscoveryClient - Discovery Client initialized at timestamp 1757178399189 with initial instances count: 3
+2025-09-07 00:06:39.190 [main] INFO  c.netflix.discovery.DiscoveryClient - Saw local status change event StatusChangeEvent [timestamp=1757178399190, current=UP, previous=STARTING]
+2025-09-07 00:06:39.191 [DiscoveryClient-InstanceInfoReplicator-0] INFO  c.netflix.discovery.DiscoveryClient - DiscoveryClient_GATEWAY-SERVICE/192.168.1.9:gateway-service:8080: registering service...
+2025-09-07 00:06:39.205 [DiscoveryClient-InstanceInfoReplicator-0] INFO  c.netflix.discovery.DiscoveryClient - DiscoveryClient_GATEWAY-SERVICE/192.168.1.9:gateway-service:8080 - registration status: 204
+2025-09-07 00:06:39.260 [main] INFO  o.s.b.w.e.netty.NettyWebServer - Netty started on port 8080
+2025-09-07 00:06:39.272 [main] INFO  c.e.g.GatewayServiceApplication - Started GatewayServiceApplication in 1.016 seconds (process running for 1.222)
+2025-09-07 00:08:47.559 [AsyncResolver-bootstrap-executor-0] INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2025-09-07 00:09:45.402 [http-nio-8060-exec-6] DEBUG org.hibernate.SQL - 
+    select
+        ce1_0.id,
+        ce1_0.created_at,
+        ce1_0.description,
+        ce1_0.enabled,
+        ce1_0.end_time,
+        ce1_0.price,
+        ce1_0.title 
+    from
+        course ce1_0 
+    where
+        ce1_0.id=?
+2025-09-07 00:09:45.408 [http-nio-8060-exec-6] DEBUG org.hibernate.SQL - 
+    select
+        ce1_0.id,
+        ce1_0.created_at,
+        ce1_0.description,
+        ce1_0.enabled,
+        ce1_0.end_time,
+        ce1_0.price,
+        ce1_0.title 
+    from
+        course ce1_0 
+    where
+        ce1_0.id=?
+2025-09-07 00:10:58.034 [http-nio-8060-exec-8] DEBUG org.hibernate.SQL - 
+    select
+        ce1_0.id,
+        ce1_0.created_at,
+        ce1_0.description,
+        ce1_0.enabled,
+        ce1_0.end_time,
+        ce1_0.price,
+        ce1_0.title 
+    from
+        course ce1_0 
+    where
+        ce1_0.created_at>=? 
+        and ce1_0.created_at<=? 
+    offset
+        ? rows 
+    fetch
+        first ? rows only
+2025-09-07 00:11:06.346 [http-nio-8060-exec-9] DEBUG org.hibernate.SQL - 
+    select
+        ce1_0.id,
+        ce1_0.created_at,
+        ce1_0.description,
+        ce1_0.enabled,
+        ce1_0.end_time,
+        ce1_0.price,
+        ce1_0.title 
+    from
+        course ce1_0 
+    where
+        ce1_0.created_at>=? 
+        and ce1_0.created_at<=? 
+    offset
+        ? rows 
+    fetch
+        first ? rows only
+2025-09-07 00:11:20.197 [http-nio-8060-exec-10] DEBUG org.hibernate.SQL - 
+    select
+        ce1_0.id,
+        ce1_0.created_at,
+        ce1_0.description,
+        ce1_0.enabled,
+        ce1_0.end_time,
+        ce1_0.price,
+        ce1_0.title 
+    from
+        course ce1_0 
+    where
+        ce1_0.created_at>=? 
+        and ce1_0.created_at<=? 
+    offset
+        ? rows 
+    fetch
+        first ? rows only
+2025-09-07 00:11:39.077 [AsyncResolver-bootstrap-executor-0] INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
